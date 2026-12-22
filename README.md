@@ -1,4 +1,4 @@
-# Nexus example
+# Nexus
 
 A way to give AI agents more rules without filling up their context.
 
@@ -23,6 +23,8 @@ Measured with 40 separate Claude Haiku agents and scored by a script. The pass c
 **[How it was measured and its limits](benchmark/README.md) · [Full results](benchmark/results.md) · [Raw data](benchmark/run5)**
 
 ## How it works
+
+Claude Code reads a project's `CLAUDE.md` when a session starts. That file points to the project's Nexus branch, so the right rules are there from the first message. Nothing runs in the background.
 
 ![Rules in three levels: global, areas and topics](docs/tree.svg)
 

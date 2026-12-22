@@ -61,38 +61,31 @@ def report(extra, failed):
 
 
 def chart(extra):
-    left, right, top, bottom, most = 70, 560, 84, 330, 20000
-    x = lambda rules: left + (right - left) * rules / 1000
-    y = lambda tokens: bottom - (bottom - top) * tokens / most
-    nexus, _ = interval(extra["nexus"])
-    points = [(rules, *interval(extra[s])) for s, rules in FILES.items()]
-    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410" '
-           'font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">',
-           f"<title>Extra tokens for one task. One file: {', '.join(f'{m:,.0f} with {r:,} rules' for r, m, _ in points)}. "
+    left, right, top, bottom = 60, 580, 105, 320
+    points = {rules: mean(extra[setup]) for setup, rules in FILES.items()}
+    nexus = mean(extra["nexus"])
+    x = lambda rules: left + (right - left) * (rules - 100) / 900
+    y = lambda tokens: bottom - (bottom - top) * tokens / max(points.values())
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" '
+           'font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">',
+           f"<title>Extra tokens for one task. One file: {', '.join(f'{m:,.0f} with {r:,} rules' for r, m in points.items())}. "
            f"Nexus: {nexus:,.0f} at every size.</title>",
-           '<rect width="720" height="410" rx="12" fill="#FFFFFF"/>',
-           '<text x="24" y="34" font-size="17" font-weight="600" fill="#191919">One file grows with every rule, a Nexus branch doesn\'t</text>',
-           '<text x="24" y="56" fill="#666666">Extra tokens the agent carries for one task, compared with no rules</text>']
-    for value in range(0, most + 1, 5000):
-        svg.append(f'<path d="M{left} {y(value):.1f}H{right}" stroke="#E6E6E6"/>'
-                   f'<text x="{left - 10}" y="{y(value) + 4:.1f}" text-anchor="end" fill="#666666">{value:,}</text>')
-    for rules in FILES.values():
-        svg.append(f'<text x="{x(rules):.1f}" y="{bottom + 22}" text-anchor="middle" fill="#666666">{rules:,}</text>')
-    svg.append(f'<text x="{(left + right) / 2}" y="{bottom + 42}" text-anchor="middle" fill="#666666">Rules in total</text>')
-    line = " ".join(f"{x(r):.1f},{y(m):.1f}" for r, m, _ in points)
-    svg.append(f'<polyline points="{line}" fill="none" stroke="#257DE0" stroke-width="2"/>')
-    svg.append(f'<path d="M{x(100):.1f} {y(nexus):.1f}H{x(1000):.1f}" stroke="#F47230" stroke-width="2"/>')
-    for rules, m, _ in points:
-        svg.append(f'<circle cx="{x(rules):.1f}" cy="{y(m):.1f}" r="5" fill="#257DE0" stroke="#FFFFFF" stroke-width="2"/>')
-    for rules, m, _ in points[1:2]:
-        svg.append(f'<text x="{x(rules):.1f}" y="{y(m) - 14:.1f}" text-anchor="middle" fill="#191919">{m:,.0f}</text>')
-    last = points[-1][1]
-    svg += [f'<text x="{right + 14}" y="{y(last) - 2:.1f}" font-weight="600" fill="#191919">One file</text>',
-            f'<text x="{right + 14}" y="{y(last) + 15:.1f}" fill="#666666">{last:,.0f} tokens</text>',
-            f'<text x="{right + 14}" y="{y(nexus) - 2:.1f}" font-weight="600" fill="#191919">Nexus</text>',
-            f'<text x="{right + 14}" y="{y(nexus) + 15:.1f}" fill="#666666">{nexus:,.0f} tokens</text>',
-            '<text x="24" y="395" font-size="12" fill="#666666">Averages of 8 tasks, Claude Haiku, 22 Dec 2026. 95% intervals are smaller than the dots. '
-            'Data: benchmark/run5</text>', "</svg>"]
+           '<rect width="720" height="420" rx="12" fill="#FFFFFF"/>',
+           '<text x="24" y="36" font-size="18" font-weight="600" fill="#191919">One file grows with every rule, a Nexus branch doesn\'t</text>',
+           '<text x="24" y="59" fill="#666666">Extra tokens the agent carries for one task</text>',
+           f'<path d="M{left - 20} {bottom}H{right + 20}" stroke="#D0D0D0"/>']
+    for name, color, line in (("One file", "#257DE0", points), ("Nexus", "#F47230", dict.fromkeys(points, nexus))):
+        path = " ".join(f"{x(r):.1f},{y(m):.1f}" for r, m in line.items())
+        svg.append(f'<polyline points="{path}" fill="none" stroke="{color}" stroke-width="3" stroke-linejoin="round"/>')
+        for rules, m in line.items():
+            svg.append(f'<circle cx="{x(rules):.1f}" cy="{y(m):.1f}" r="6" fill="{color}" stroke="#FFFFFF" stroke-width="2"/>')
+        svg.append(f'<text x="{right + 18}" y="{y(line[1000]) + 5:.1f}" font-size="15" font-weight="600" fill="#191919">{name}</text>')
+    for rules, m in points.items():
+        svg += [f'<text x="{x(rules):.1f}" y="{y(m) - 15:.1f}" text-anchor="middle" fill="#191919">{m:,.0f}</text>',
+                f'<text x="{x(rules):.1f}" y="{bottom + 24}" text-anchor="middle" fill="#666666">{rules:,} rules</text>']
+    svg += [f'<text x="{x(1000):.1f}" y="{y(nexus) - 15:.1f}" text-anchor="middle" fill="#191919">{nexus:,.0f}</text>',
+            '<text x="24" y="383" font-size="12" fill="#666666">Averages of 8 tasks, Claude Haiku, 22 Dec 2026. Data: benchmark/run5</text>',
+            '<text x="24" y="401" font-size="12" fill="#666666">Nexus was measured once, because its branch is the same at every size.</text>', "</svg>"]
     return "\n".join(svg) + "\n"
 
 
