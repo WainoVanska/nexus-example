@@ -62,7 +62,9 @@ Finish with scripts/check.py.
 
 ## Why I built it
 
-I revised for a data structures exam with Claude, and rules started to form along the way: draw a picture when it helps, give hints instead of answers. When I started revising for linear algebra, they were already there. My own rules are in a private repo with the same structure. This one has made-up café rules as an example.
+I had many projects going at the same time, and each had its own instructions for AI on several levels. I wanted them in one place: a branch for my studies, one for my own projects and later one for work, each building on the rules above it.
+
+This repo is a template that anyone can start using. The café rules are only an example. My own version is private and holds the rules I've collected from my studies and projects.
 
 Unlike an app's own memory, I decide what is saved, Git shows every change, and any tool can read the files.
 
