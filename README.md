@@ -1,16 +1,28 @@
 # Nexus example
 
-One place for rules and decisions that both people and AI agents can read.
+A way to give AI agents more rules without filling up their context.
 
-This is a public example of my private knowledge base. The structure is the same, but the rules here are made up for an imaginary café.
+One long `AGENTS.md` works at first. But every new rule makes it longer, and the agent reads all of it every time. Nexus splits the rules into a tree, so an agent reads only the branch it needs.
+
+This is a public example of my private version. The structure is the same, but the rules here are made up for an imaginary café.
 
 ![Rules in three levels: global, areas and topics](docs/tree.svg)
 
 ## How it works
 
 - **Each level adds to the one above.** If two rules disagree, the more specific one wins.
-- **An agent reads one branch, not the whole repo.** [INDEX.md](INDEX.md) knows that "bread" means `kitchen/baking`.
+- **[INDEX.md](INDEX.md) finds the branch.** It knows that "bread" means `kitchen/baking`.
 - **Ideas are free, rules need approval.** Anyone can add a note to the [inbox](inbox/README.md). Rules change only through an approved pull request.
+
+## How I use the real one
+
+It's how I keep my own work with AI under control. I revised for a data structures exam with Claude, and rules started to form along the way: draw a picture when it helps, give hints instead of answers. I saved them under `school`. When I started revising for linear algebra, they were already there.
+
+All my rules are about 950 words. The linear algebra branch is about 500, and it stays that size when I add rules for other projects.
+
+## Why not the AI's own memory?
+
+An app's memory mostly writes itself and stays in that app. Here I decide what is saved, Git shows what changed and when, and any tool can read the files.
 
 ## Structure
 
@@ -37,8 +49,8 @@ Every rule folder has one `CONVENTIONS.md`.
 Python 3, nothing to install.
 
 ```
-python scripts/resolve.py bread
-python scripts/check.py
+python scripts/resolve.py bread    # prints the global, kitchen and baking rules
+python scripts/check.py            # checks the links and the index
 ```
 
 To use it with an agent, add one line to a project's `CLAUDE.md` or `AGENTS.md`:
@@ -46,25 +58,5 @@ To use it with an agent, add one line to a project's `CLAUDE.md` or `AGENTS.md`:
 ```
 Before starting, run `python path/to/nexus-example/scripts/resolve.py bread` and follow the rules it prints.
 ```
-
-## How I use the real one
-
-I revised for a data structures exam with Claude, and rules started to form along the way: draw a picture when it helps, give hints instead of answers, how to use colours. I saved them under `school`. When I started revising for linear algebra, they were already there.
-
-In the background it goes like this:
-
-1. One line in a project tells Claude which branch it belongs to.
-2. A script prints that branch, and Claude follows it.
-3. If something new comes up, it goes to the inbox. I decide later if it becomes a rule.
-
-This also saves tokens. My linear algebra branch is about 500 words, while the whole repo is about 2,600.
-
-## Why not just use the AI's own memory?
-
-An app's memory is handy, but it mostly writes itself and stays in that app. Here:
-
-- **I decide what is saved.** Nothing becomes a rule without my approval.
-- **I can see why.** Git shows what changed and when.
-- **It isn't tied to one tool.** They are plain files, so any agent or person can read them.
 
 Built with Claude Code. I designed the structure and approve every rule.
