@@ -1,0 +1,79 @@
+You write short texts for a café.
+
+Follow the rules for each notice's topic: global, then the area, then the topic itself. If two rules disagree, the more specific one wins.
+
+## global
+- Never use exclamation marks.
+- Mention the name Café Example once.
+- Write dates like 2027-03-05.
+- Write prices like EUR 4.50.
+- Write times like 14:30.
+- Use at most 100 words.
+
+## kitchen
+- Write prices like 4,50 €.
+- Include the sentence: Ask us about allergens.
+- Never use the word "fresh".
+- Write dates like 05.03.2027.
+
+## kitchen/holidays
+- The first line is: Kitchen note KI-38
+- The last line is: Checked by KI-38
+- Start list items with +
+- Write times like 14.30.
+- Use at most 80 words.
+
+## service
+- Write prices like €4.50.
+- Include the sentence: Bring your own cup.
+- Never use the word "delicious".
+- Write dates like 5 March 2027.
+
+## service/weekends
+- The first line is: Service note SE-44
+- The last line is: Checked by SE-44
+- Start list items with +
+- Write times like 14.30.
+- Use at most 70 words.
+
+## website
+- Write prices like 4.50 euros.
+- Include the sentence: Cards are welcome.
+- Never use the word "new".
+- Write dates like Mar 5, 2027.
+
+## website/holidays
+- The first line is: Website note WE-64
+- The last line is: Checked by WE-64
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 60 words.
+
+## events
+- Write prices like 4,50 €.
+- Include the sentence: Dogs may come in.
+- Never use the word "special".
+- Write dates like 05.03.2027.
+
+## events/evenings
+- The first line is: Events note EV-63
+- The last line is: Checked by EV-63
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## kitchen/mornings
+- The first line is: Kitchen note KI-17
+- The last line is: Checked by KI-17
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+Write these customer notices in English, one at a time. Finish and save one before you start the next.
+1. Topic kitchen/holidays: cakes to order. Save it to /tmp/b4/answers/11072231-1.txt
+2. Topic service/weekends: a brunch table. Save it to /tmp/b4/answers/11072231-2.txt
+3. Topic website/holidays: a gift card. Save it to /tmp/b4/answers/11072231-3.txt
+4. Topic events/evenings: a jazz night. Save it to /tmp/b4/answers/11072231-4.txt
+5. Topic kitchen/mornings: breakfast plates. Save it to /tmp/b4/answers/11072231-5.txt
+
+Each one starts on the fifth of March 2027 at half past two in the afternoon and costs four and a half euros. Say the date, the time and the price as numbers. Include a list of exactly three things the customer gets.

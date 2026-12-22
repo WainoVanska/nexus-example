@@ -3,14 +3,16 @@
 - links between files work
 - every folder with rules is in INDEX.md, and the other way round
 - no two topics share a name
+- no branch is longer than MAX_WORDS, so the tree keeps saving tokens
 """
 import re
 import sys
 from collections import Counter
 from pathlib import Path
 
-from resolve import ROOT, topics
+from resolve import ROOT, branch, topics
 
+MAX_WORDS = 500
 LINK = re.compile(r"\]\(([^)\s]+)\)")
 
 
@@ -37,9 +39,17 @@ def index_errors():
         yield f"INDEX.md: '{name}' is used by more than one topic"
 
 
+def long_branches():
+    for path, _ in topics():
+        files = [ROOT / folder / "CONVENTIONS.md" for folder in branch(path)]
+        words = sum(len(file.read_text(encoding="utf-8").split()) for file in files if file.exists())
+        if words > MAX_WORDS:
+            yield f"{path}: branch has {words} words, the limit is {MAX_WORDS}"
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    errors = [*broken_links(), *index_errors()]
+    errors = [*broken_links(), *index_errors(), *long_branches()]
     print("\n".join(errors) or f"OK: {len(list(topics()))} topics")
     sys.exit(1 if errors else 0)
 

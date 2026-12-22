@@ -35,9 +35,21 @@ Claude Haiku agents wrote the same eight short texts with four different setups.
 
 In a second test, agents picked the right branch from 50 topics in 39 of 40 tries.
 
-**Does it save tokens?** Yes, if the branch is loaded at the start of a session: about 1,100 extra tokens instead of 5,900 with 300 rules. If the agent has to run a command to get the rules, the extra step can cost more than it saves. In a long session the difference is small either way.
+## Does it save tokens?
 
-**Trade-offs**
+Yes, and more as the rules grow. Extra tokens in the context for one task:
+
+| Rules in total | One file | Nexus | Saved |
+|---|---|---|---|
+| 100 | 2,689 | 1,820 | **32%** |
+| 300 | 5,927 | 1,820 | **69%** |
+| 1,000 | 20,056 | 1,820 | **91%** |
+
+This is the saving on rules, not on the whole bill. In a long session most tokens go to the conversation itself, so the total saving is about 2% with 300 rules and 10% with 1,000 (estimate).
+
+The branch has to be loaded at the start of a session. When the agent ran a command to get it, the extra step cost more than it saved.
+
+## Trade-offs
 
 - Compared with one long file, the texts didn't get better.
 - A rule in the wrong branch is never read, so someone has to keep the tree tidy.
@@ -65,7 +77,7 @@ nexus-example/
 ├── benchmark/                the test and all its answers
 └── scripts/
     ├── resolve.py            prints the rules for a topic
-    └── check.py              finds broken links and missing topics
+    └── check.py              finds broken links, missing topics and too long branches
 ```
 
 ## Try it
