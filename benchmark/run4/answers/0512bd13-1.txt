@@ -1,0 +1,8 @@
+Kitchen note KI-38
+Café Example takes cake orders for the holidays. Orders open on 05.03.2027 at 14.30, and each cake costs 4,50 €.
+Every order includes:
++ A whole cake, boxed for pickup
++ A personal message piped on top
++ A pack of candles
+Ask us about allergens.
+Checked by KI-38

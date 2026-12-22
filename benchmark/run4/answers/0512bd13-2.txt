@@ -1,0 +1,8 @@
+Service note SE-44
+Café Example now serves a brunch table on weekends, starting 5 March 2027 at 14.30.
+The brunch table costs €4.50 per guest and includes:
++ Coffee or tea
++ A pastry basket
++ Orange juice
+Bring your own cup.
+Checked by SE-44

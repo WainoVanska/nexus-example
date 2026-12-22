@@ -121,7 +121,32 @@ Decided before running:
 - **Savings:** it must add at least 50% fewer extra tokens than the 300-rule file, both for one notice and for five topics.
 - **Growth:** the savings must be bigger with 1,000 rules than with 300.
 
-Not run yet.
+22 December 2026, Claude Haiku, 10 agents. The 100- and 300-rule rows come from round 3. Every setup followed all rules, except one miss in the 300-rule file.
+
+| Rules in total | One topic: one file | One topic: Nexus | Saved | Five topics: one file | Five topics: Nexus | Saved |
+|---|---|---|---|---|---|---|
+| 100 | 2,689 | 1,820 | 32% | 5,445 | 4,490 | 18% |
+| 300 | 5,927 | 1,820 | 69% | 8,783 | 4,490 | 49% |
+| 1,000 | 20,056 | 1,820 | 91% | 22,648 | 4,490 | 80% |
+
+The numbers are extra tokens in the context compared with no rules. Nexus has the same number on every row because the branches stay the same size, so it was run once and not again for each total.
+
+- **Quality: passed.** Nexus followed 143 of 143 rules.
+- **Savings: passed for one topic (69%), just missed for five (49%, the limit was 50%).**
+- **Growth: passed.** One file grows with every rule, a branch doesn't.
+- **Loading at the start fixed the cost problem from round 3.** Estimated the same way, one notice costs about 2,500 and five topics 7,900, less than any of the long files. Running the command cost 11,500 and 54,100.
+
+**In daily use** ([cost.py](cost.py), an estimate): five sessions a day for a month, 50 steps each, context growing from 100,000 to 250,000 tokens.
+
+| Rules in total | One file | Nexus | Saved on rules | Saved on everything |
+|---|---|---|---|---|
+| 100 | 1.8M | 1.3M | 32% | 0.5% |
+| 300 | 4.1M | 1.3M | 69% | 2.2% |
+| 1,000 | 13.8M | 1.3M | 91% | 9.6% |
+
+So the rules get much cheaper, but they are a small part of a long session. Most of the tokens go to reading the conversation again, and Nexus doesn't change that.
+
+Not tested: 1,000 rules with other models, conflicting rules in the same branch, and real projects over several weeks.
 
 ## Run it again
 
