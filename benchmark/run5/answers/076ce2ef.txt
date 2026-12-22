@@ -1,0 +1,9 @@
+Service note SE-30
+Café Example opens its counter for early coffee on 5 March 2027 at 2:30 pm.
+Early coffee costs €4.50.
+Customers get:
+* a hot coffee served at the counter
+* a warm start to the morning
+* an easy stop on the way to work
+Bring your own cup.
+Checked by SE-30

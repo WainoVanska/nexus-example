@@ -1,0 +1,11 @@
+Kitchen note KI-24
+
+Café Example starts a soup and bread plate on 05.03.2027 at 2:30 pm. The plate costs 4,50 €.
+
+Each plate includes:
+* one bowl of soup
+* one slice of bread
+* butter
+
+Ask us about allergens.
+Checked by KI-24

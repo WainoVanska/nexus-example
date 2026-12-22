@@ -12,3 +12,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/check.py
+      - run: python benchmark/test_score.py
+      - run: python benchmark/report.py --check

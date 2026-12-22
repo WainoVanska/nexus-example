@@ -1,0 +1,8 @@
+Service note SE-30
+Café Example starts early coffee at the counter on 5 March 2027 at 2:30 pm. The price is €4.50.
+Each early coffee includes:
+* one hot drink of your choice
+* a fast pickup at the counter
+* a seat at the counter
+Bring your own cup.
+Checked by SE-30

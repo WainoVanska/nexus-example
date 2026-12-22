@@ -1,0 +1,9 @@
+Website note WE-50
+Café Example online order notice
+Your cheese box order starts on Mar 5, 2027 at 14.30. The price is 4.50 euros.
+The customer receives:
++ One cheese box
++ A printed order receipt
++ An order confirmation email
+Cards are welcome.
+Checked by WE-50

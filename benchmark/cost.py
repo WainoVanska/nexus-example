@@ -5,13 +5,18 @@ Usage: python benchmark/cost.py
 Cost is in normal-priced input tokens: 1.25 when text is first cached, 0.1 every time it
 is read again. Change the assumptions below to match your own use.
 """
+from statistics import mean
+
+from report import FILES, load
+
 SESSIONS = 5 * 22        # five sessions a day, 22 days
 STEPS = 50               # model calls in a session
 START, END = 100_000, 250_000  # context at the start and at the end of a session
 WRITE, READ = 1.25, 0.1
 
-NEXUS = 1_820            # round 4, one topic, branch loaded at the start
-ONE_FILE = {100: 2_689, 300: 5_927, 1000: 20_056}  # rounds 3 and 4, one topic
+EXTRA, _ = load()        # measured in round 5
+NEXUS = mean(EXTRA["nexus"])
+ONE_FILE = {rules: mean(EXTRA[setup]) for setup, rules in FILES.items()}
 
 
 def month(tokens):
