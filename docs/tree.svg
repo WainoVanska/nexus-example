@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Rules in three levels: global, areas and topics. Asking for bread reads global, kitchen and baking.</title>
+<rect width="720" height="350" rx="12" fill="#FFFFFF"/>
+<g font-size="13" text-anchor="middle">
+<text x="105" y="34" font-weight="600" fill="#0C447C">Level 1: global</text><text x="105" y="52" font-size="12" fill="#5F5E5A">apply everywhere</text>
+<text x="350" y="34" font-weight="600" fill="#3C3489">Level 2: areas</text><text x="350" y="52" font-size="12" fill="#5F5E5A">add to global</text>
+<text x="595" y="34" font-weight="600" fill="#085041">Level 3: topics</text><text x="595" y="52" font-size="12" fill="#5F5E5A">most specific, win</text>
+</g>
+<g fill="none" stroke="#A9A79F" stroke-width="1.2"><path d="M170 175H215V205H270"/><path d="M215 205V265H270"/><path d="M430 115H475V145H510"/><path d="M430 265H510"/></g>
+<g fill="none" stroke="#E08A00" stroke-width="3"><path d="M170 175H215V115H270"/><path d="M430 115H475V95H510"/></g>
+<g font-size="15" text-anchor="middle">
+<rect x="40" y="158" width="130" height="34" rx="7" fill="#E6F1FB" stroke="#E08A00" stroke-width="2.5"/><text x="105.0" y="180" fill="#0C447C" font-weight="600">global</text>
+<rect x="270" y="98" width="160" height="34" rx="7" fill="#EEEDFE" stroke="#E08A00" stroke-width="2.5"/><text x="350.0" y="120" fill="#3C3489" font-weight="600">kitchen</text>
+<rect x="270" y="188" width="160" height="34" rx="7" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/><text x="350.0" y="210" fill="#3C3489" font-weight="400">service</text>
+<rect x="270" y="248" width="160" height="34" rx="7" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/><text x="350.0" y="270" fill="#3C3489" font-weight="400">website</text>
+<rect x="510" y="78" width="170" height="34" rx="7" fill="#E1F5EE" stroke="#E08A00" stroke-width="2.5"/><text x="595.0" y="100" fill="#085041" font-weight="600">baking</text>
+<rect x="510" y="128" width="170" height="34" rx="7" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/><text x="595.0" y="150" fill="#085041" font-weight="400">coffee</text>
+<rect x="510" y="248" width="170" height="34" rx="7" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/><text x="595.0" y="270" fill="#085041" font-weight="400">online-orders</text>
+</g><path d="M40 320H76" stroke="#E08A00" stroke-width="3"/><text x="88" y="325" font-size="13" fill="#444441">An agent asked about bread reads only this branch.</text></svg>
