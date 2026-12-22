@@ -1,0 +1,11 @@
+Kitchen note KI-31
+
+Café Example opens a pancake table on 05.03.2027 at 2.30 p.m.
+The pancake table costs 4,50 €.
+Customers get:
+• Pancakes served at the table
+• A choice of toppings
+• A cup of coffee or tea
+
+Ask us about allergens.
+Checked by KI-31

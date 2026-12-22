@@ -1,0 +1,11 @@
+Website note WE-50
+Dear customer, thank you for your online order of a cheese box.
+Your order starts on Mar 5, 2027 at 14.30.
+The price is 4.50 euros.
+You get:
++ One cheese box
++ An order confirmation by email
++ Delivery to your door
+Cards are welcome.
+Thank you for choosing Café Example.
+Checked by WE-50

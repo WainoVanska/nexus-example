@@ -2,83 +2,45 @@
 
 A way to give AI agents more rules without filling up their context.
 
-One long `AGENTS.md` works at first. But every new rule makes it longer, and the agent reads all of it every time. Nexus splits the rules into a tree, so an agent reads only the branch it needs.
-
-This is a public example of my private version. The structure is the same, but the rules here are made up for an imaginary café.
-
-![Rules in three levels: global, areas and topics](docs/tree.svg)
-
-## How it works
-
-- **Each level adds to the one above.** If two rules disagree, the more specific one wins.
-- **[INDEX.md](INDEX.md) finds the branch.** It knows that "bread" means `kitchen/baking`.
-- **Ideas are free, rules need approval.** Anyone can add a note to the [inbox](inbox/README.md). Rules change only through an approved pull request.
-
-## How I use the real one
-
-I revised for a data structures exam with Claude, and rules started to form along the way: draw a picture when it helps, give hints instead of answers. I saved them under `school`. When I started revising for linear algebra, they were already there.
-
-All my rules are about 950 words. The linear algebra branch is about 500, and it stays that size when I add rules for other projects.
+One long `AGENTS.md` grows with every rule, and the agent reads all of it every time. Nexus splits the rules into a tree, so an agent gets only the branch it needs.
 
 ## Does it work?
 
-Claude Haiku agents wrote the same eight short texts with four different setups. Each text had 11 rules to follow, such as a word limit or a date format, and a script checked them.
+**With 1,000 rules, Nexus used 96% fewer extra tokens than one long file. The agents followed the rules just as well.**
 
-| Setup | Rules followed | Rule text the agent had to read |
-|---|---|---|
-| No rules | 27 of 88 (31%) | 0 words |
-| **Nexus (one branch)** | **87 of 88 (99%)** | **99 words** |
-| One file, 100 rules | 86 of 88 (98%) | 716 words |
-| One file, 300 rules | 88 of 88 (100%) | 2,101 words |
+![Extra tokens for one task: one file grows from 2,400 to 18,900 tokens, Nexus stays at 850](docs/scaling.svg)
 
-**With Nexus the agent followed the rules about as well as with the 300-rule file, but read 95% less.**
-
-In a second test, agents picked the right branch from 50 topics in 39 of 40 tries.
-
-## Does it save tokens?
-
-Yes, and more as the rules grow. Extra tokens in the context for one task:
-
-| Rules in total | One file | Nexus | Saved |
+| Setup | Rules followed | Extra tokens | Saved with Nexus |
 |---|---|---|---|
-| 100 | 2,689 | 1,820 | **32%** |
-| 300 | 5,927 | 1,820 | **69%** |
-| 1,000 | 20,056 | 1,820 | **91%** |
+| No rules | 23 of 88 | 0 | |
+| **Nexus** | **88 of 88** | **848** | |
+| One file, 100 rules | 88 of 88 | 2,393 | 65% |
+| One file, 300 rules | 88 of 88 | 5,879 | 86% |
+| One file, 1,000 rules | 88 of 88 | 18,864 | 96% |
 
-This is the saving on rules, not on the whole bill. In a long session most tokens go to the conversation itself, so the total saving is about 2% with 300 rules and 10% with 1,000 (estimate).
+Measured with 40 separate Claude Haiku agents and scored by a script. The pass criteria were set before the run.
 
-The branch has to be loaded at the start of a session. When the agent ran a command to get it, the extra step cost more than it saved.
+**[How it was measured and its limits](benchmark/README.md) · [Full results](benchmark/results.md) · [Raw data](benchmark/run5)**
+
+## How it works
+
+![Rules in three levels: global, areas and topics](docs/tree.svg)
+
+- **Each level adds to the one above.** If two rules disagree, the more specific one wins.
+- **[INDEX.md](INDEX.md) finds the branch.** It knows that "bread" means `kitchen/baking`.
+- **Ideas are free, rules need approval.** Anyone can add a note to the [inbox](inbox/README.md), but rules change only through an approved pull request.
 
 ## Trade-offs
 
-- Compared with one long file, the texts didn't get better.
-- A rule in the wrong branch is never read, so someone has to keep the tree tidy.
+- It saves tokens on rules, not on the conversation. In long sessions that is about 3% of everything with 300 rules and 10% with 1,000 (estimate).
 - For a few dozen rules, one file is simpler.
+- A rule in the wrong branch is never read, so someone has to keep the tree tidy.
 
-It's a small test with one model. [Full results and limits](benchmark/README.md)
+## How I use the real one
 
-## Why not the AI's own memory?
+This is a public example with made-up café rules. My private version has the same structure. I revised for a data structures exam with Claude, and rules started to form along the way: draw a picture when it helps, give hints instead of answers. When I started revising for linear algebra, they were already there.
 
-An app's memory mostly writes itself and stays in that app. Here I decide what is saved, Git shows what changed and when, and any tool can read the files.
-
-## Structure
-
-```
-nexus-example/
-├── INDEX.md                  every topic and its other names
-├── global/                   rules for everything, in CONVENTIONS.md like in every folder
-├── kitchen/                  food safety
-│   ├── baking/               bread and pastries
-│   └── coffee/               coffee and other drinks
-├── service/                  serving customers
-├── website/                  texts and updates
-│   └── online-orders/        orders made online
-├── inbox/                    ideas that are not rules yet
-├── benchmark/                the test and all its answers
-└── scripts/
-    ├── resolve.py            prints the rules for a topic
-    └── check.py              finds broken links, missing topics and too long branches
-```
+Unlike an app's own memory, I decide what is saved, Git shows every change, and any tool can read the files.
 
 ## Try it
 
@@ -95,5 +57,27 @@ To use it with Claude Code, put the branch in the project's `CLAUDE.md`. This pr
 ```
 python scripts/resolve.py --imports bread
 ```
+
+<details>
+<summary>Folder structure</summary>
+
+```
+nexus-example/
+├── INDEX.md                  every topic and its other names
+├── global/                   rules for everything, in CONVENTIONS.md like in every folder
+├── kitchen/                  food safety
+│   ├── baking/               bread and pastries
+│   └── coffee/               coffee and other drinks
+├── service/                  serving customers
+├── website/                  texts and updates
+│   └── online-orders/        orders made online
+├── inbox/                    ideas that are not rules yet
+├── benchmark/                the test, its data and results
+└── scripts/
+    ├── resolve.py            prints the rules for a topic
+    └── check.py              finds broken links, missing topics and too long branches
+```
+
+</details>
 
 Built with Claude Code. I designed the structure and approve every rule.

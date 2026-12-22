@@ -1,0 +1,8 @@
+Service note SE-30
+Early coffee at the counter at Café Example starts on 5 March 2027 at 2:30 pm. One coffee costs €4.50.
+You get:
+* A coffee poured at the counter
+* A quick service before the morning rush
+* A friendly welcome from our team
+Bring your own cup.
+Checked by SE-30
