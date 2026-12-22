@@ -19,7 +19,7 @@
 
 | Practice | Here |
 |---|---|
-| Pass criteria before the run | [Committed first](https://github.com/WainoVanska/nexus-example/commit/64f860f744ab614b5baec86b09358d2c0bfa44d8), and all three passed |
+| Pass criteria before the run | [Committed first](https://github.com/WainoVanska/nexus-rules/commit/64f860f744ab614b5baec86b09358d2c0bfa44d8), and all three passed |
 | New tasks for the final test | None of the eight topics was used in the earlier rounds |
 | A baseline | The same tasks without any rules |
 | Code as the judge, not an AI | [score.py](score.py), with [tests](test_score.py) that every kind of mistake is caught |

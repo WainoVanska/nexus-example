@@ -39,6 +39,15 @@ def find(query):
     return hits[0]
 
 
+def import_line(folder):
+    """Return the line that makes Claude Code load this folder's rules from a CLAUDE.md."""
+    path = (ROOT / folder / "CONVENTIONS.md").as_posix()
+    home = Path.home().as_posix()
+    if path.startswith(home + "/"):
+        path = "~" + path[len(home):]
+    return "@" + path.replace(" ", "\\ ")
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     args = sys.argv[1:]
@@ -51,7 +60,7 @@ def main():
     for folder in dict.fromkeys(folders):
         file = ROOT / folder / "CONVENTIONS.md"
         if imports:
-            print(f"@{file.as_posix()}")
+            print(import_line(folder))
         else:
             print(f"--- {folder} ---\n{file.read_text(encoding='utf-8').strip()}\n")
 
