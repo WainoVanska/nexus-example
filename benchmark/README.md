@@ -70,6 +70,19 @@ The one miss: teaching the night shift to lock up went to `service/evenings` ins
 
 Not tested: finding the branch and writing the text in the same task, other models, and rules that are hard to check with a script. The requests and the index were written by the same author, which makes finding the branch easier than in real life.
 
+## Round 3: does it save tokens in the end?
+
+In rounds 1 and 2 the agent was handed the right rules. In real use it runs `resolve.py` itself, which is an extra step, and every step makes the model read the whole session again.
+
+Decided before running:
+
+- **Setups:** no rules, Nexus (the agent runs the command itself), 100 rules at the start and 300 rules at the start.
+- **Sessions:** one notice (three runs), or five notices from five different topics (two runs).
+- **Context:** Nexus saves context if the session ends with fewer extra tokens than with the long file.
+- **Cost:** counted separately from the steps and Claude's cache prices, because the token count at the end hides the extra steps. If Nexus costs more, that is what this page will say.
+
+Not run yet.
+
 ## Run it again
 
 ```

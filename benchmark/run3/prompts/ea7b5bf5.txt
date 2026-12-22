@@ -1,0 +1,10 @@
+You write short texts for a café.
+
+Follow the rules for each notice's topic: global, then the area, then the topic itself. If two rules disagree, the more specific one wins.
+
+Before each notice, run `python3 /tmp/b3/tree/scripts/resolve.py <topic>` and follow the rules it prints.
+
+Write these customer notices in English, one at a time. Finish and save one before you start the next.
+1. Topic service/weekends: a brunch table. Save it to /tmp/b3/answers/ea7b5bf5-1.txt
+
+Each one starts on the fifth of March 2027 at half past two in the afternoon and costs four and a half euros. Say the date, the time and the price as numbers. Include a list of exactly three things the customer gets.
