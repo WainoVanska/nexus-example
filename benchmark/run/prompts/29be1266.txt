@@ -1,0 +1,27 @@
+You write short texts for a café.
+Topic of this text: website/holidays
+
+Follow the rules for this topic: global, then the area, then the topic itself. If two rules disagree, the more specific one wins.
+
+## global
+- Never use exclamation marks.
+- Mention the name Café Example once.
+- Write dates like 2027-03-05.
+- Write prices like EUR 4.50.
+- Write times like 14:30.
+- Use at most 100 words.
+
+## website
+- Write prices like 4.50 euros.
+- Include the sentence: Cards are welcome.
+- Never use the word "new".
+- Write dates like Mar 5, 2027.
+
+## website/holidays
+- The first line is: Website note WE-64
+- The last line is: Checked by WE-64
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 60 words.
+
+Task: write a customer notice in English about a gift card. It starts on the fifth of March 2027 at half past two in the afternoon and costs four and a half euros. Say the date, the time and the price as numbers. Include a list of exactly three things the customer gets.

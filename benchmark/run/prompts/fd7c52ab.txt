@@ -1,0 +1,150 @@
+You write short texts for a café.
+Topic of this text: website/mornings
+
+Follow the rules for this topic: global, then the area, then the topic itself. If two rules disagree, the more specific one wins.
+
+## global
+- Never use exclamation marks.
+- Mention the name Café Example once.
+- Write dates like 2027-03-05.
+- Write prices like EUR 4.50.
+- Write times like 14:30.
+- Use at most 100 words.
+
+## kitchen
+- Write prices like 4,50 €.
+- Include the sentence: Ask us about allergens.
+- Never use the word "fresh".
+- Write dates like 05.03.2027.
+
+## kitchen/mornings
+- The first line is: Kitchen note KI-17
+- The last line is: Checked by KI-17
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## kitchen/evenings
+- The first line is: Kitchen note KI-24
+- The last line is: Checked by KI-24
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## kitchen/weekends
+- The first line is: Kitchen note KI-31
+- The last line is: Checked by KI-31
+- Start list items with •
+- Write times like 2.30 p.m..
+- Use at most 60 words.
+
+## kitchen/holidays
+- The first line is: Kitchen note KI-38
+- The last line is: Checked by KI-38
+- Start list items with +
+- Write times like 14.30.
+- Use at most 80 words.
+
+## service
+- Write prices like €4.50.
+- Include the sentence: Bring your own cup.
+- Never use the word "delicious".
+- Write dates like 5 March 2027.
+
+## service/mornings
+- The first line is: Service note SE-30
+- The last line is: Checked by SE-30
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## service/evenings
+- The first line is: Service note SE-37
+- The last line is: Checked by SE-37
+- Start list items with •
+- Write times like 2.30 p.m..
+- Use at most 90 words.
+
+## service/weekends
+- The first line is: Service note SE-44
+- The last line is: Checked by SE-44
+- Start list items with +
+- Write times like 14.30.
+- Use at most 70 words.
+
+## service/holidays
+- The first line is: Service note SE-51
+- The last line is: Checked by SE-51
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## website
+- Write prices like 4.50 euros.
+- Include the sentence: Cards are welcome.
+- Never use the word "new".
+- Write dates like Mar 5, 2027.
+
+## website/mornings
+- The first line is: Website note WE-43
+- The last line is: Checked by WE-43
+- Start list items with •
+- Write times like 2.30 p.m..
+- Use at most 80 words.
+
+## website/evenings
+- The first line is: Website note WE-50
+- The last line is: Checked by WE-50
+- Start list items with +
+- Write times like 14.30.
+- Use at most 60 words.
+
+## website/weekends
+- The first line is: Website note WE-57
+- The last line is: Checked by WE-57
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## website/holidays
+- The first line is: Website note WE-64
+- The last line is: Checked by WE-64
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 60 words.
+
+## events
+- Write prices like 4,50 €.
+- Include the sentence: Dogs may come in.
+- Never use the word "special".
+- Write dates like 05.03.2027.
+
+## events/mornings
+- The first line is: Events note EV-56
+- The last line is: Checked by EV-56
+- Start list items with +
+- Write times like 14.30.
+- Use at most 90 words.
+
+## events/evenings
+- The first line is: Events note EV-63
+- The last line is: Checked by EV-63
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## events/weekends
+- The first line is: Events note EV-70
+- The last line is: Checked by EV-70
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 90 words.
+
+## events/holidays
+- The first line is: Events note EV-77
+- The last line is: Checked by EV-77
+- Start list items with •
+- Write times like 14.30.
+- Use at most 70 words.
+
+Task: write a customer notice in English about an online coffee subscription. It starts on the fifth of March 2027 at half past two in the afternoon and costs four and a half euros. Say the date, the time and the price as numbers. Include a list of exactly three things the customer gets.
