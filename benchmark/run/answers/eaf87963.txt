@@ -1,0 +1,14 @@
+Kitchen note KI-17
+
+Café Example: breakfast plates
+
+Our breakfast plates start on 05.03.2027 at 14.30. Every plate costs 4,50 €.
+
+Every plate comes with:
+- two eggs
+- toast with butter
+- seasonal fruit
+
+Ask us about allergens.
+
+Checked by KI-17

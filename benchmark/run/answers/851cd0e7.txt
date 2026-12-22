@@ -1,0 +1,9 @@
+Kitchen note KI-38
+Café Example now takes orders for holiday cakes. Cake orders start on 05.03.2027 at 14.30.
+Each cake costs 4,50 €. Ask us about allergens.
+Every order includes:
++ One cake of your choice from the holiday menu
++ A printed list of ingredients
++ A box for carrying it home
+Please order at least two days before you need the cake.
+Checked by KI-38

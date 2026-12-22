@@ -1,0 +1,7 @@
+Service note SE-44
+Café Example has a brunch table reserved for you on 5 March 2027 at 14.30. The table costs €4.50.
++ A reserved brunch table for your party
++ A seat at the table from 14.30
++ Access to the brunch menu
+Bring your own cup.
+Checked by SE-44

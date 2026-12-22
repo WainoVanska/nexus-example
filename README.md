@@ -20,6 +20,10 @@ It's how I keep my own work with AI under control. I revised for a data structur
 
 All my rules are about 950 words. The linear algebra branch is about 500, and it stays that size when I add rules for other projects.
 
+## Does it work?
+
+I tested it with 32 short writing tasks. An agent that read one branch followed 99% of the rules, about the same as one that read all 300 rules (100%), with 95% fewer words of rules to read. Without rules it was 31%. The tree doesn't make the answers better, it makes the same result cheaper. [Test and limits](benchmark/README.md)
+
 ## Why not the AI's own memory?
 
 An app's memory mostly writes itself and stays in that app. Here I decide what is saved, Git shows what changed and when, and any tool can read the files.
@@ -37,6 +41,7 @@ nexus-example/
 ├── website/                  texts and updates
 │   └── online-orders/        orders made online
 ├── inbox/                    ideas that are not rules yet
+├── benchmark/                test: one branch or one long file?
 └── scripts/
     ├── resolve.py            prints the rules for one topic
     └── check.py              finds broken links and missing topics

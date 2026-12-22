@@ -1,0 +1,14 @@
+Website note WE-43
+
+Café Example is starting an online coffee subscription, and we want you to know the details before you sign up.
+
+Your subscription starts on Mar 5, 2027 at 2.30 p.m. Each delivery costs 4.50 euros.
+
+Every subscription includes:
+• One bag of whole-bean coffee in each delivery
+• Free delivery to your door
+• The option to pause or cancel from your account at any time
+
+Cards are welcome.
+
+Checked by WE-43

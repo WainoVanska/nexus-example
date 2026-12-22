@@ -1,0 +1,12 @@
+Website note WE-43
+
+Café Example online coffee subscription
+
+Your subscription starts on Mar 5, 2027 at 2.30 p.m. The price is 4.50 euros. Cards are welcome.
+
+You get:
+• One bag of coffee beans in every delivery
+• A reminder by email before each delivery
+• Free delivery on every order
+
+Checked by WE-43

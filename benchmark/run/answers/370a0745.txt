@@ -1,0 +1,12 @@
+Kitchen note KI-38
+
+Café Example is taking orders for cakes. The order starts on 05.03.2027 at 14.30, and each cake costs 4,50 €.
+
+Every cake order includes:
++ one cake, made to your chosen size
++ a printed card with your name and pickup time
++ a box for easy transport
+
+Ask us about allergens.
+
+Checked by KI-38
