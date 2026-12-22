@@ -1,0 +1,4 @@
+You write short texts for a café.
+Topic of this text: website/evenings
+
+Task: write a customer notice in English about an online order for a cheese box. It starts on the fifth of March 2027 at half past two in the afternoon and costs four and a half euros. Say the date, the time and the price as numbers. Include a list of exactly three things the customer gets.

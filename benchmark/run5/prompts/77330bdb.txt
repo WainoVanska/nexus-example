@@ -1,0 +1,1408 @@
+You write short texts for a café.
+Topic of this text: service/mornings
+
+Follow the rules for this topic: global, then the area, then the topic itself. If two rules disagree, the more specific one wins.
+
+## global
+- Never use exclamation marks.
+- Mention the name Café Example once.
+- Write dates like 2027-03-05.
+- Write prices like EUR 4.50.
+- Write times like 14:30.
+- Use at most 100 words.
+
+## kitchen
+- Write prices like 4,50 €.
+- Include the sentence: Ask us about allergens.
+- Never use the word "fresh".
+- Write dates like 05.03.2027.
+
+## kitchen/mornings
+- The first line is: Kitchen note KI-17
+- The last line is: Checked by KI-17
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## kitchen/evenings
+- The first line is: Kitchen note KI-24
+- The last line is: Checked by KI-24
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## kitchen/weekends
+- The first line is: Kitchen note KI-31
+- The last line is: Checked by KI-31
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## kitchen/holidays
+- The first line is: Kitchen note KI-38
+- The last line is: Checked by KI-38
+- Start list items with +
+- Write times like 14.30.
+- Use at most 80 words.
+
+## kitchen/groups
+- The first line is: Kitchen note KI-45
+- The last line is: Checked by KI-45
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## service
+- Write prices like €4.50.
+- Include the sentence: Bring your own cup.
+- Never use the word "delicious".
+- Write dates like 5 March 2027.
+
+## service/mornings
+- The first line is: Service note SE-30
+- The last line is: Checked by SE-30
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## service/evenings
+- The first line is: Service note SE-37
+- The last line is: Checked by SE-37
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## service/weekends
+- The first line is: Service note SE-44
+- The last line is: Checked by SE-44
+- Start list items with +
+- Write times like 14.30.
+- Use at most 70 words.
+
+## service/holidays
+- The first line is: Service note SE-51
+- The last line is: Checked by SE-51
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## service/groups
+- The first line is: Service note SE-58
+- The last line is: Checked by SE-58
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## website
+- Write prices like 4.50 euros.
+- Include the sentence: Cards are welcome.
+- Never use the word "new".
+- Write dates like Mar 5, 2027.
+
+## website/mornings
+- The first line is: Website note WE-43
+- The last line is: Checked by WE-43
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## website/evenings
+- The first line is: Website note WE-50
+- The last line is: Checked by WE-50
+- Start list items with +
+- Write times like 14.30.
+- Use at most 60 words.
+
+## website/weekends
+- The first line is: Website note WE-57
+- The last line is: Checked by WE-57
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## website/holidays
+- The first line is: Website note WE-64
+- The last line is: Checked by WE-64
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## website/groups
+- The first line is: Website note WE-71
+- The last line is: Checked by WE-71
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## events
+- Write prices like 4,50 €.
+- Include the sentence: Dogs may come in.
+- Never use the word "special".
+- Write dates like 05.03.2027.
+
+## events/mornings
+- The first line is: Events note EV-56
+- The last line is: Checked by EV-56
+- Start list items with +
+- Write times like 14.30.
+- Use at most 90 words.
+
+## events/evenings
+- The first line is: Events note EV-63
+- The last line is: Checked by EV-63
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## events/weekends
+- The first line is: Events note EV-70
+- The last line is: Checked by EV-70
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## events/holidays
+- The first line is: Events note EV-77
+- The last line is: Checked by EV-77
+- Start list items with •
+- Write times like 14.30.
+- Use at most 70 words.
+
+## events/groups
+- The first line is: Events note EV-84
+- The last line is: Checked by EV-84
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## delivery
+- Write prices like €4.50.
+- Include the sentence: Tables can be reserved.
+- Never use the word "best".
+- Write dates like 5 March 2027.
+
+## delivery/mornings
+- The first line is: Delivery note DE-69
+- The last line is: Checked by DE-69
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## delivery/evenings
+- The first line is: Delivery note DE-76
+- The last line is: Checked by DE-76
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## delivery/weekends
+- The first line is: Delivery note DE-83
+- The last line is: Checked by DE-83
+- Start list items with •
+- Write times like 14.30.
+- Use at most 60 words.
+
+## delivery/holidays
+- The first line is: Delivery note DE-90
+- The last line is: Checked by DE-90
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## delivery/groups
+- The first line is: Delivery note DE-97
+- The last line is: Checked by DE-97
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## training
+- Write prices like 4.50 euros.
+- Include the sentence: Wifi is free.
+- Never use the word "fresh".
+- Write dates like Mar 5, 2027.
+
+## training/mornings
+- The first line is: Training note TR-82
+- The last line is: Checked by TR-82
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## training/evenings
+- The first line is: Training note TR-89
+- The last line is: Checked by TR-89
+- Start list items with •
+- Write times like 14.30.
+- Use at most 90 words.
+
+## training/weekends
+- The first line is: Training note TR-96
+- The last line is: Checked by TR-96
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## training/holidays
+- The first line is: Training note TR-103
+- The last line is: Checked by TR-103
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## training/groups
+- The first line is: Training note TR-110
+- The last line is: Checked by TR-110
+- Start list items with *
+- Write times like 14.30.
+- Use at most 70 words.
+
+## suppliers
+- Write prices like 4,50 €.
+- Include the sentence: Please keep your receipt.
+- Never use the word "delicious".
+- Write dates like 05.03.2027.
+
+## suppliers/mornings
+- The first line is: Suppliers note SU-95
+- The last line is: Checked by SU-95
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## suppliers/evenings
+- The first line is: Suppliers note SU-102
+- The last line is: Checked by SU-102
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## suppliers/weekends
+- The first line is: Suppliers note SU-109
+- The last line is: Checked by SU-109
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## suppliers/holidays
+- The first line is: Suppliers note SU-116
+- The last line is: Checked by SU-116
+- Start list items with *
+- Write times like 14.30.
+- Use at most 60 words.
+
+## suppliers/groups
+- The first line is: Suppliers note SU-123
+- The last line is: Checked by SU-123
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## social
+- Write prices like €4.50.
+- Include the sentence: Lost items are kept for a week.
+- Never use the word "new".
+- Write dates like 5 March 2027.
+
+## social/mornings
+- The first line is: Social note SO-108
+- The last line is: Checked by SO-108
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## social/evenings
+- The first line is: Social note SO-115
+- The last line is: Checked by SO-115
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## social/weekends
+- The first line is: Social note SO-122
+- The last line is: Checked by SO-122
+- Start list items with *
+- Write times like 14.30.
+- Use at most 90 words.
+
+## social/holidays
+- The first line is: Social note SO-129
+- The last line is: Checked by SO-129
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## social/groups
+- The first line is: Social note SO-136
+- The last line is: Checked by SO-136
+- Start list items with +
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## shop
+- Write prices like 4.50 euros.
+- Include the sentence: Tap water is free.
+- Never use the word "special".
+- Write dates like Mar 5, 2027.
+
+## shop/mornings
+- The first line is: Shop note SH-121
+- The last line is: Checked by SH-121
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## shop/evenings
+- The first line is: Shop note SH-128
+- The last line is: Checked by SH-128
+- Start list items with *
+- Write times like 14.30.
+- Use at most 80 words.
+
+## shop/weekends
+- The first line is: Shop note SH-135
+- The last line is: Checked by SH-135
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## shop/holidays
+- The first line is: Shop note SH-142
+- The last line is: Checked by SH-142
+- Start list items with +
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## shop/groups
+- The first line is: Shop note SH-149
+- The last line is: Checked by SH-149
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## cleaning
+- Write prices like 4,50 €.
+- Include the sentence: The lift is on the left.
+- Never use the word "best".
+- Write dates like 05.03.2027.
+
+## cleaning/mornings
+- The first line is: Cleaning note CL-134
+- The last line is: Checked by CL-134
+- Start list items with *
+- Write times like 14.30.
+- Use at most 70 words.
+
+## cleaning/evenings
+- The first line is: Cleaning note CL-141
+- The last line is: Checked by CL-141
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## cleaning/weekends
+- The first line is: Cleaning note CL-148
+- The last line is: Checked by CL-148
+- Start list items with +
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## cleaning/holidays
+- The first line is: Cleaning note CL-155
+- The last line is: Checked by CL-155
+- Start list items with -
+- Write times like 14.30.
+- Use at most 90 words.
+
+## cleaning/groups
+- The first line is: Cleaning note CL-162
+- The last line is: Checked by CL-162
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-10
+- Write prices like 4,50 €.
+- Include the sentence: Ask us about allergens.
+- Never use the word "fresh".
+- Write dates like 05.03.2027.
+
+## branch-10/mornings
+- The first line is: Branch 10 note B10-17
+- The last line is: Checked by B10-17
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-10/evenings
+- The first line is: Branch 10 note B10-24
+- The last line is: Checked by B10-24
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-10/weekends
+- The first line is: Branch 10 note B10-31
+- The last line is: Checked by B10-31
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-10/holidays
+- The first line is: Branch 10 note B10-38
+- The last line is: Checked by B10-38
+- Start list items with +
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-10/groups
+- The first line is: Branch 10 note B10-45
+- The last line is: Checked by B10-45
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## branch-11
+- Write prices like €4.50.
+- Include the sentence: Bring your own cup.
+- Never use the word "delicious".
+- Write dates like 5 March 2027.
+
+## branch-11/mornings
+- The first line is: Branch 11 note B11-30
+- The last line is: Checked by B11-30
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-11/evenings
+- The first line is: Branch 11 note B11-37
+- The last line is: Checked by B11-37
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-11/weekends
+- The first line is: Branch 11 note B11-44
+- The last line is: Checked by B11-44
+- Start list items with +
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-11/holidays
+- The first line is: Branch 11 note B11-51
+- The last line is: Checked by B11-51
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## branch-11/groups
+- The first line is: Branch 11 note B11-58
+- The last line is: Checked by B11-58
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## branch-12
+- Write prices like 4.50 euros.
+- Include the sentence: Cards are welcome.
+- Never use the word "new".
+- Write dates like Mar 5, 2027.
+
+## branch-12/mornings
+- The first line is: Branch 12 note B12-43
+- The last line is: Checked by B12-43
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## branch-12/evenings
+- The first line is: Branch 12 note B12-50
+- The last line is: Checked by B12-50
+- Start list items with +
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-12/weekends
+- The first line is: Branch 12 note B12-57
+- The last line is: Checked by B12-57
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-12/holidays
+- The first line is: Branch 12 note B12-64
+- The last line is: Checked by B12-64
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-12/groups
+- The first line is: Branch 12 note B12-71
+- The last line is: Checked by B12-71
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-13
+- Write prices like 4,50 €.
+- Include the sentence: Dogs may come in.
+- Never use the word "special".
+- Write dates like 05.03.2027.
+
+## branch-13/mornings
+- The first line is: Branch 13 note B13-56
+- The last line is: Checked by B13-56
+- Start list items with +
+- Write times like 14.30.
+- Use at most 90 words.
+
+## branch-13/evenings
+- The first line is: Branch 13 note B13-63
+- The last line is: Checked by B13-63
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-13/weekends
+- The first line is: Branch 13 note B13-70
+- The last line is: Checked by B13-70
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-13/holidays
+- The first line is: Branch 13 note B13-77
+- The last line is: Checked by B13-77
+- Start list items with •
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-13/groups
+- The first line is: Branch 13 note B13-84
+- The last line is: Checked by B13-84
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## branch-14
+- Write prices like €4.50.
+- Include the sentence: Tables can be reserved.
+- Never use the word "best".
+- Write dates like 5 March 2027.
+
+## branch-14/mornings
+- The first line is: Branch 14 note B14-69
+- The last line is: Checked by B14-69
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## branch-14/evenings
+- The first line is: Branch 14 note B14-76
+- The last line is: Checked by B14-76
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## branch-14/weekends
+- The first line is: Branch 14 note B14-83
+- The last line is: Checked by B14-83
+- Start list items with •
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-14/holidays
+- The first line is: Branch 14 note B14-90
+- The last line is: Checked by B14-90
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-14/groups
+- The first line is: Branch 14 note B14-97
+- The last line is: Checked by B14-97
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-15
+- Write prices like 4.50 euros.
+- Include the sentence: Wifi is free.
+- Never use the word "fresh".
+- Write dates like Mar 5, 2027.
+
+## branch-15/mornings
+- The first line is: Branch 15 note B15-82
+- The last line is: Checked by B15-82
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## branch-15/evenings
+- The first line is: Branch 15 note B15-89
+- The last line is: Checked by B15-89
+- Start list items with •
+- Write times like 14.30.
+- Use at most 90 words.
+
+## branch-15/weekends
+- The first line is: Branch 15 note B15-96
+- The last line is: Checked by B15-96
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-15/holidays
+- The first line is: Branch 15 note B15-103
+- The last line is: Checked by B15-103
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-15/groups
+- The first line is: Branch 15 note B15-110
+- The last line is: Checked by B15-110
+- Start list items with *
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-16
+- Write prices like 4,50 €.
+- Include the sentence: Please keep your receipt.
+- Never use the word "delicious".
+- Write dates like 05.03.2027.
+
+## branch-16/mornings
+- The first line is: Branch 16 note B16-95
+- The last line is: Checked by B16-95
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-16/evenings
+- The first line is: Branch 16 note B16-102
+- The last line is: Checked by B16-102
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## branch-16/weekends
+- The first line is: Branch 16 note B16-109
+- The last line is: Checked by B16-109
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## branch-16/holidays
+- The first line is: Branch 16 note B16-116
+- The last line is: Checked by B16-116
+- Start list items with *
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-16/groups
+- The first line is: Branch 16 note B16-123
+- The last line is: Checked by B16-123
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-17
+- Write prices like €4.50.
+- Include the sentence: Lost items are kept for a week.
+- Never use the word "new".
+- Write dates like 5 March 2027.
+
+## branch-17/mornings
+- The first line is: Branch 17 note B17-108
+- The last line is: Checked by B17-108
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## branch-17/evenings
+- The first line is: Branch 17 note B17-115
+- The last line is: Checked by B17-115
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## branch-17/weekends
+- The first line is: Branch 17 note B17-122
+- The last line is: Checked by B17-122
+- Start list items with *
+- Write times like 14.30.
+- Use at most 90 words.
+
+## branch-17/holidays
+- The first line is: Branch 17 note B17-129
+- The last line is: Checked by B17-129
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-17/groups
+- The first line is: Branch 17 note B17-136
+- The last line is: Checked by B17-136
+- Start list items with +
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-18
+- Write prices like 4.50 euros.
+- Include the sentence: Tap water is free.
+- Never use the word "special".
+- Write dates like Mar 5, 2027.
+
+## branch-18/mornings
+- The first line is: Branch 18 note B18-121
+- The last line is: Checked by B18-121
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-18/evenings
+- The first line is: Branch 18 note B18-128
+- The last line is: Checked by B18-128
+- Start list items with *
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-18/weekends
+- The first line is: Branch 18 note B18-135
+- The last line is: Checked by B18-135
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## branch-18/holidays
+- The first line is: Branch 18 note B18-142
+- The last line is: Checked by B18-142
+- Start list items with +
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## branch-18/groups
+- The first line is: Branch 18 note B18-149
+- The last line is: Checked by B18-149
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-19
+- Write prices like 4,50 €.
+- Include the sentence: The lift is on the left.
+- Never use the word "best".
+- Write dates like 05.03.2027.
+
+## branch-19/mornings
+- The first line is: Branch 19 note B19-134
+- The last line is: Checked by B19-134
+- Start list items with *
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-19/evenings
+- The first line is: Branch 19 note B19-141
+- The last line is: Checked by B19-141
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## branch-19/weekends
+- The first line is: Branch 19 note B19-148
+- The last line is: Checked by B19-148
+- Start list items with +
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## branch-19/holidays
+- The first line is: Branch 19 note B19-155
+- The last line is: Checked by B19-155
+- Start list items with -
+- Write times like 14.30.
+- Use at most 90 words.
+
+## branch-19/groups
+- The first line is: Branch 19 note B19-162
+- The last line is: Checked by B19-162
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-20
+- Write prices like 4,50 €.
+- Include the sentence: Ask us about allergens.
+- Never use the word "fresh".
+- Write dates like 05.03.2027.
+
+## branch-20/mornings
+- The first line is: Branch 20 note B20-17
+- The last line is: Checked by B20-17
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-20/evenings
+- The first line is: Branch 20 note B20-24
+- The last line is: Checked by B20-24
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-20/weekends
+- The first line is: Branch 20 note B20-31
+- The last line is: Checked by B20-31
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-20/holidays
+- The first line is: Branch 20 note B20-38
+- The last line is: Checked by B20-38
+- Start list items with +
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-20/groups
+- The first line is: Branch 20 note B20-45
+- The last line is: Checked by B20-45
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## branch-21
+- Write prices like €4.50.
+- Include the sentence: Bring your own cup.
+- Never use the word "delicious".
+- Write dates like 5 March 2027.
+
+## branch-21/mornings
+- The first line is: Branch 21 note B21-30
+- The last line is: Checked by B21-30
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-21/evenings
+- The first line is: Branch 21 note B21-37
+- The last line is: Checked by B21-37
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-21/weekends
+- The first line is: Branch 21 note B21-44
+- The last line is: Checked by B21-44
+- Start list items with +
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-21/holidays
+- The first line is: Branch 21 note B21-51
+- The last line is: Checked by B21-51
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## branch-21/groups
+- The first line is: Branch 21 note B21-58
+- The last line is: Checked by B21-58
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## branch-22
+- Write prices like 4.50 euros.
+- Include the sentence: Cards are welcome.
+- Never use the word "new".
+- Write dates like Mar 5, 2027.
+
+## branch-22/mornings
+- The first line is: Branch 22 note B22-43
+- The last line is: Checked by B22-43
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## branch-22/evenings
+- The first line is: Branch 22 note B22-50
+- The last line is: Checked by B22-50
+- Start list items with +
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-22/weekends
+- The first line is: Branch 22 note B22-57
+- The last line is: Checked by B22-57
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-22/holidays
+- The first line is: Branch 22 note B22-64
+- The last line is: Checked by B22-64
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-22/groups
+- The first line is: Branch 22 note B22-71
+- The last line is: Checked by B22-71
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-23
+- Write prices like 4,50 €.
+- Include the sentence: Dogs may come in.
+- Never use the word "special".
+- Write dates like 05.03.2027.
+
+## branch-23/mornings
+- The first line is: Branch 23 note B23-56
+- The last line is: Checked by B23-56
+- Start list items with +
+- Write times like 14.30.
+- Use at most 90 words.
+
+## branch-23/evenings
+- The first line is: Branch 23 note B23-63
+- The last line is: Checked by B23-63
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-23/weekends
+- The first line is: Branch 23 note B23-70
+- The last line is: Checked by B23-70
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-23/holidays
+- The first line is: Branch 23 note B23-77
+- The last line is: Checked by B23-77
+- Start list items with •
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-23/groups
+- The first line is: Branch 23 note B23-84
+- The last line is: Checked by B23-84
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## branch-24
+- Write prices like €4.50.
+- Include the sentence: Tables can be reserved.
+- Never use the word "best".
+- Write dates like 5 March 2027.
+
+## branch-24/mornings
+- The first line is: Branch 24 note B24-69
+- The last line is: Checked by B24-69
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## branch-24/evenings
+- The first line is: Branch 24 note B24-76
+- The last line is: Checked by B24-76
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## branch-24/weekends
+- The first line is: Branch 24 note B24-83
+- The last line is: Checked by B24-83
+- Start list items with •
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-24/holidays
+- The first line is: Branch 24 note B24-90
+- The last line is: Checked by B24-90
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-24/groups
+- The first line is: Branch 24 note B24-97
+- The last line is: Checked by B24-97
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-25
+- Write prices like 4.50 euros.
+- Include the sentence: Wifi is free.
+- Never use the word "fresh".
+- Write dates like Mar 5, 2027.
+
+## branch-25/mornings
+- The first line is: Branch 25 note B25-82
+- The last line is: Checked by B25-82
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## branch-25/evenings
+- The first line is: Branch 25 note B25-89
+- The last line is: Checked by B25-89
+- Start list items with •
+- Write times like 14.30.
+- Use at most 90 words.
+
+## branch-25/weekends
+- The first line is: Branch 25 note B25-96
+- The last line is: Checked by B25-96
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-25/holidays
+- The first line is: Branch 25 note B25-103
+- The last line is: Checked by B25-103
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-25/groups
+- The first line is: Branch 25 note B25-110
+- The last line is: Checked by B25-110
+- Start list items with *
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-26
+- Write prices like 4,50 €.
+- Include the sentence: Please keep your receipt.
+- Never use the word "delicious".
+- Write dates like 05.03.2027.
+
+## branch-26/mornings
+- The first line is: Branch 26 note B26-95
+- The last line is: Checked by B26-95
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-26/evenings
+- The first line is: Branch 26 note B26-102
+- The last line is: Checked by B26-102
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## branch-26/weekends
+- The first line is: Branch 26 note B26-109
+- The last line is: Checked by B26-109
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## branch-26/holidays
+- The first line is: Branch 26 note B26-116
+- The last line is: Checked by B26-116
+- Start list items with *
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-26/groups
+- The first line is: Branch 26 note B26-123
+- The last line is: Checked by B26-123
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-27
+- Write prices like €4.50.
+- Include the sentence: Lost items are kept for a week.
+- Never use the word "new".
+- Write dates like 5 March 2027.
+
+## branch-27/mornings
+- The first line is: Branch 27 note B27-108
+- The last line is: Checked by B27-108
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## branch-27/evenings
+- The first line is: Branch 27 note B27-115
+- The last line is: Checked by B27-115
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## branch-27/weekends
+- The first line is: Branch 27 note B27-122
+- The last line is: Checked by B27-122
+- Start list items with *
+- Write times like 14.30.
+- Use at most 90 words.
+
+## branch-27/holidays
+- The first line is: Branch 27 note B27-129
+- The last line is: Checked by B27-129
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-27/groups
+- The first line is: Branch 27 note B27-136
+- The last line is: Checked by B27-136
+- Start list items with +
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-28
+- Write prices like 4.50 euros.
+- Include the sentence: Tap water is free.
+- Never use the word "special".
+- Write dates like Mar 5, 2027.
+
+## branch-28/mornings
+- The first line is: Branch 28 note B28-121
+- The last line is: Checked by B28-121
+- Start list items with -
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-28/evenings
+- The first line is: Branch 28 note B28-128
+- The last line is: Checked by B28-128
+- Start list items with *
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-28/weekends
+- The first line is: Branch 28 note B28-135
+- The last line is: Checked by B28-135
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## branch-28/holidays
+- The first line is: Branch 28 note B28-142
+- The last line is: Checked by B28-142
+- Start list items with +
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## branch-28/groups
+- The first line is: Branch 28 note B28-149
+- The last line is: Checked by B28-149
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-29
+- Write prices like 4,50 €.
+- Include the sentence: The lift is on the left.
+- Never use the word "best".
+- Write dates like 05.03.2027.
+
+## branch-29/mornings
+- The first line is: Branch 29 note B29-134
+- The last line is: Checked by B29-134
+- Start list items with *
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-29/evenings
+- The first line is: Branch 29 note B29-141
+- The last line is: Checked by B29-141
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## branch-29/weekends
+- The first line is: Branch 29 note B29-148
+- The last line is: Checked by B29-148
+- Start list items with +
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## branch-29/holidays
+- The first line is: Branch 29 note B29-155
+- The last line is: Checked by B29-155
+- Start list items with -
+- Write times like 14.30.
+- Use at most 90 words.
+
+## branch-29/groups
+- The first line is: Branch 29 note B29-162
+- The last line is: Checked by B29-162
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-30
+- Write prices like 4,50 €.
+- Include the sentence: Ask us about allergens.
+- Never use the word "fresh".
+- Write dates like 05.03.2027.
+
+## branch-30/mornings
+- The first line is: Branch 30 note B30-17
+- The last line is: Checked by B30-17
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-30/evenings
+- The first line is: Branch 30 note B30-24
+- The last line is: Checked by B30-24
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-30/weekends
+- The first line is: Branch 30 note B30-31
+- The last line is: Checked by B30-31
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-30/holidays
+- The first line is: Branch 30 note B30-38
+- The last line is: Checked by B30-38
+- Start list items with +
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-30/groups
+- The first line is: Branch 30 note B30-45
+- The last line is: Checked by B30-45
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## branch-31
+- Write prices like €4.50.
+- Include the sentence: Bring your own cup.
+- Never use the word "delicious".
+- Write dates like 5 March 2027.
+
+## branch-31/mornings
+- The first line is: Branch 31 note B31-30
+- The last line is: Checked by B31-30
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-31/evenings
+- The first line is: Branch 31 note B31-37
+- The last line is: Checked by B31-37
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-31/weekends
+- The first line is: Branch 31 note B31-44
+- The last line is: Checked by B31-44
+- Start list items with +
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-31/holidays
+- The first line is: Branch 31 note B31-51
+- The last line is: Checked by B31-51
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## branch-31/groups
+- The first line is: Branch 31 note B31-58
+- The last line is: Checked by B31-58
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 70 words.
+
+## branch-32
+- Write prices like 4.50 euros.
+- Include the sentence: Cards are welcome.
+- Never use the word "new".
+- Write dates like Mar 5, 2027.
+
+## branch-32/mornings
+- The first line is: Branch 32 note B32-43
+- The last line is: Checked by B32-43
+- Start list items with •
+- Write times like 2.30 p.m.
+- Use at most 80 words.
+
+## branch-32/evenings
+- The first line is: Branch 32 note B32-50
+- The last line is: Checked by B32-50
+- Start list items with +
+- Write times like 14.30.
+- Use at most 60 words.
+
+## branch-32/weekends
+- The first line is: Branch 32 note B32-57
+- The last line is: Checked by B32-57
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## branch-32/holidays
+- The first line is: Branch 32 note B32-64
+- The last line is: Checked by B32-64
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 60 words.
+
+## branch-32/groups
+- The first line is: Branch 32 note B32-71
+- The last line is: Checked by B32-71
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## branch-33
+- Write prices like 4,50 €.
+- Include the sentence: Dogs may come in.
+- Never use the word "special".
+- Write dates like 05.03.2027.
+
+## branch-33/mornings
+- The first line is: Branch 33 note B33-56
+- The last line is: Checked by B33-56
+- Start list items with +
+- Write times like 14.30.
+- Use at most 90 words.
+
+## branch-33/evenings
+- The first line is: Branch 33 note B33-63
+- The last line is: Checked by B33-63
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## branch-33/weekends
+- The first line is: Branch 33 note B33-70
+- The last line is: Checked by B33-70
+- Start list items with *
+- Write times like 2.30 p.m.
+- Use at most 90 words.
+
+## branch-33/holidays
+- The first line is: Branch 33 note B33-77
+- The last line is: Checked by B33-77
+- Start list items with •
+- Write times like 14.30.
+- Use at most 70 words.
+
+## branch-33/groups
+- The first line is: Branch 33 note B33-84
+- The last line is: Checked by B33-84
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+Task: write a customer notice in English about an early coffee at the counter. It starts on the fifth of March 2027 at half past two in the afternoon and costs four and a half euros. Say the date, the time and the price as numbers. Include a list of exactly three things the customer gets.

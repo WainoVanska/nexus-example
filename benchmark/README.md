@@ -148,6 +148,18 @@ So the rules get much cheaper, but they are a small part of a long session. Most
 
 Not tested: 1,000 rules with other models, conflicting rules in the same branch, and real projects over several weeks.
 
+## Round 5: confirmation test
+
+Decided before running. Eight topics that no earlier round used, five setups each, 40 agents, one run per task and setup. The setups are compared task by task.
+
+- **Tokens:** Nexus must add fewer extra tokens than each long file, with the whole 95% confidence interval above zero.
+- **Growth:** the saving must grow from 100 to 300 to 1,000 rules.
+- **Quality:** Nexus must be at most 5 percentage points behind each long file in rules followed.
+
+Extra tokens means compared with the same task without rules. The intervals are paired t intervals over the eight tasks.
+
+Not run yet.
+
 ## Run it again
 
 ```

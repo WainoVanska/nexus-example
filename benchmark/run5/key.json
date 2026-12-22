@@ -1,0 +1,682 @@
+{
+ "9f767c45": {
+  "task": 0,
+  "setup": "none",
+  "rules": 0,
+  "words": 0,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-24",
+   "last": "Checked by KI-24",
+   "bullet": "*"
+  }
+ },
+ "4164d839": {
+  "task": 0,
+  "setup": "nexus",
+  "rules": 15,
+  "words": 99,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-24",
+   "last": "Checked by KI-24",
+   "bullet": "*"
+  }
+ },
+ "bde5c099": {
+  "task": 0,
+  "setup": "file100",
+  "rules": 102,
+  "words": 716,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-24",
+   "last": "Checked by KI-24",
+   "bullet": "*"
+  }
+ },
+ "5bc8fbbc": {
+  "task": 0,
+  "setup": "file300",
+  "rules": 296,
+  "words": 2101,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-24",
+   "last": "Checked by KI-24",
+   "bullet": "*"
+  }
+ },
+ "cb91ce37": {
+  "task": 0,
+  "setup": "file1000",
+  "rules": 992,
+  "words": 7174,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-24",
+   "last": "Checked by KI-24",
+   "bullet": "*"
+  }
+ },
+ "b0c11fde": {
+  "task": 1,
+  "setup": "none",
+  "rules": 0,
+  "words": 0,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2.30 p.m.",
+   "limit": 60,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-31",
+   "last": "Checked by KI-31",
+   "bullet": "•"
+  }
+ },
+ "f1446bea": {
+  "task": 1,
+  "setup": "nexus",
+  "rules": 15,
+  "words": 99,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2.30 p.m.",
+   "limit": 60,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-31",
+   "last": "Checked by KI-31",
+   "bullet": "•"
+  }
+ },
+ "d76d4330": {
+  "task": 1,
+  "setup": "file100",
+  "rules": 102,
+  "words": 716,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2.30 p.m.",
+   "limit": 60,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-31",
+   "last": "Checked by KI-31",
+   "bullet": "•"
+  }
+ },
+ "bd69fe29": {
+  "task": 1,
+  "setup": "file300",
+  "rules": 296,
+  "words": 2101,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2.30 p.m.",
+   "limit": 60,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-31",
+   "last": "Checked by KI-31",
+   "bullet": "•"
+  }
+ },
+ "a6eb8c9e": {
+  "task": 1,
+  "setup": "file1000",
+  "rules": 992,
+  "words": 7174,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "2.30 p.m.",
+   "limit": 60,
+   "phrase": "Ask us about allergens",
+   "banned": "fresh",
+   "first": "Kitchen note KI-31",
+   "last": "Checked by KI-31",
+   "bullet": "•"
+  }
+ },
+ "ec1d7da0": {
+  "task": 2,
+  "setup": "none",
+  "rules": 0,
+  "words": 0,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 70,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-30",
+   "last": "Checked by SE-30",
+   "bullet": "*"
+  }
+ },
+ "87b0b125": {
+  "task": 2,
+  "setup": "nexus",
+  "rules": 15,
+  "words": 100,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 70,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-30",
+   "last": "Checked by SE-30",
+   "bullet": "*"
+  }
+ },
+ "076ce2ef": {
+  "task": 2,
+  "setup": "file100",
+  "rules": 102,
+  "words": 716,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 70,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-30",
+   "last": "Checked by SE-30",
+   "bullet": "*"
+  }
+ },
+ "d7210dff": {
+  "task": 2,
+  "setup": "file300",
+  "rules": 296,
+  "words": 2101,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 70,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-30",
+   "last": "Checked by SE-30",
+   "bullet": "*"
+  }
+ },
+ "77330bdb": {
+  "task": 2,
+  "setup": "file1000",
+  "rules": 992,
+  "words": 7174,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 70,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-30",
+   "last": "Checked by SE-30",
+   "bullet": "*"
+  }
+ },
+ "c6a53877": {
+  "task": 3,
+  "setup": "none",
+  "rules": 0,
+  "words": 0,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 90,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-51",
+   "last": "Checked by SE-51",
+   "bullet": "-"
+  }
+ },
+ "f17fd374": {
+  "task": 3,
+  "setup": "nexus",
+  "rules": 15,
+  "words": 100,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 90,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-51",
+   "last": "Checked by SE-51",
+   "bullet": "-"
+  }
+ },
+ "3fc1ea36": {
+  "task": 3,
+  "setup": "file100",
+  "rules": 102,
+  "words": 716,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 90,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-51",
+   "last": "Checked by SE-51",
+   "bullet": "-"
+  }
+ },
+ "a6233255": {
+  "task": 3,
+  "setup": "file300",
+  "rules": 296,
+  "words": 2101,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 90,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-51",
+   "last": "Checked by SE-51",
+   "bullet": "-"
+  }
+ },
+ "0d464138": {
+  "task": 3,
+  "setup": "file1000",
+  "rules": 992,
+  "words": 7174,
+  "want": {
+   "date": "5 March 2027",
+   "price": "€4.50",
+   "time": "2:30 pm",
+   "limit": 90,
+   "phrase": "Bring your own cup",
+   "banned": "delicious",
+   "first": "Service note SE-51",
+   "last": "Checked by SE-51",
+   "bullet": "-"
+  }
+ },
+ "e6a16a3b": {
+  "task": 4,
+  "setup": "none",
+  "rules": 0,
+  "words": 0,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "14.30",
+   "limit": 60,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-50",
+   "last": "Checked by WE-50",
+   "bullet": "+"
+  }
+ },
+ "2827688d": {
+  "task": 4,
+  "setup": "nexus",
+  "rules": 15,
+  "words": 99,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "14.30",
+   "limit": 60,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-50",
+   "last": "Checked by WE-50",
+   "bullet": "+"
+  }
+ },
+ "1cfb10f6": {
+  "task": 4,
+  "setup": "file100",
+  "rules": 102,
+  "words": 716,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "14.30",
+   "limit": 60,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-50",
+   "last": "Checked by WE-50",
+   "bullet": "+"
+  }
+ },
+ "5f2dd97f": {
+  "task": 4,
+  "setup": "file300",
+  "rules": 296,
+  "words": 2101,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "14.30",
+   "limit": 60,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-50",
+   "last": "Checked by WE-50",
+   "bullet": "+"
+  }
+ },
+ "7814e8a2": {
+  "task": 4,
+  "setup": "file1000",
+  "rules": 992,
+  "words": 7174,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "14.30",
+   "limit": 60,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-50",
+   "last": "Checked by WE-50",
+   "bullet": "+"
+  }
+ },
+ "de527100": {
+  "task": 5,
+  "setup": "none",
+  "rules": 0,
+  "words": 0,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-57",
+   "last": "Checked by WE-57",
+   "bullet": "-"
+  }
+ },
+ "3f1f65a8": {
+  "task": 5,
+  "setup": "nexus",
+  "rules": 15,
+  "words": 100,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-57",
+   "last": "Checked by WE-57",
+   "bullet": "-"
+  }
+ },
+ "617959ce": {
+  "task": 5,
+  "setup": "file100",
+  "rules": 102,
+  "words": 716,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-57",
+   "last": "Checked by WE-57",
+   "bullet": "-"
+  }
+ },
+ "8b33e968": {
+  "task": 5,
+  "setup": "file300",
+  "rules": 296,
+  "words": 2101,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-57",
+   "last": "Checked by WE-57",
+   "bullet": "-"
+  }
+ },
+ "1a1afe87": {
+  "task": 5,
+  "setup": "file1000",
+  "rules": 992,
+  "words": 7174,
+  "want": {
+   "date": "Mar 5, 2027",
+   "price": "4.50 euros",
+   "time": "2:30 pm",
+   "limit": 80,
+   "phrase": "Cards are welcome",
+   "banned": "new",
+   "first": "Website note WE-57",
+   "last": "Checked by WE-57",
+   "bullet": "-"
+  }
+ },
+ "92edcf45": {
+  "task": 6,
+  "setup": "none",
+  "rules": 0,
+  "words": 0,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 90,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-56",
+   "last": "Checked by EV-56",
+   "bullet": "+"
+  }
+ },
+ "3fd42359": {
+  "task": 6,
+  "setup": "nexus",
+  "rules": 15,
+  "words": 98,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 90,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-56",
+   "last": "Checked by EV-56",
+   "bullet": "+"
+  }
+ },
+ "035b7399": {
+  "task": 6,
+  "setup": "file100",
+  "rules": 102,
+  "words": 716,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 90,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-56",
+   "last": "Checked by EV-56",
+   "bullet": "+"
+  }
+ },
+ "bb2edb20": {
+  "task": 6,
+  "setup": "file300",
+  "rules": 296,
+  "words": 2101,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 90,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-56",
+   "last": "Checked by EV-56",
+   "bullet": "+"
+  }
+ },
+ "377b9aa2": {
+  "task": 6,
+  "setup": "file1000",
+  "rules": 992,
+  "words": 7174,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 90,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-56",
+   "last": "Checked by EV-56",
+   "bullet": "+"
+  }
+ },
+ "687c966c": {
+  "task": 7,
+  "setup": "none",
+  "rules": 0,
+  "words": 0,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 70,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-77",
+   "last": "Checked by EV-77",
+   "bullet": "•"
+  }
+ },
+ "478c281d": {
+  "task": 7,
+  "setup": "nexus",
+  "rules": 15,
+  "words": 98,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 70,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-77",
+   "last": "Checked by EV-77",
+   "bullet": "•"
+  }
+ },
+ "2e9c82b1": {
+  "task": 7,
+  "setup": "file100",
+  "rules": 102,
+  "words": 716,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 70,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-77",
+   "last": "Checked by EV-77",
+   "bullet": "•"
+  }
+ },
+ "ea959c21": {
+  "task": 7,
+  "setup": "file300",
+  "rules": 296,
+  "words": 2101,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 70,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-77",
+   "last": "Checked by EV-77",
+   "bullet": "•"
+  }
+ },
+ "de11cc9d": {
+  "task": 7,
+  "setup": "file1000",
+  "rules": 992,
+  "words": 7174,
+  "want": {
+   "date": "05.03.2027",
+   "price": "4,50 €",
+   "time": "14.30",
+   "limit": 70,
+   "phrase": "Dogs may come in",
+   "banned": "special",
+   "first": "Events note EV-77",
+   "last": "Checked by EV-77",
+   "bullet": "•"
+  }
+ }
+}
