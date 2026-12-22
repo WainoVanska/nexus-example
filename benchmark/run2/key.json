@@ -1,0 +1,458 @@
+{
+ "cdbd47d3": {
+  "test": "find",
+  "setup": "names only",
+  "order": [
+   7,
+   6,
+   17,
+   8,
+   19,
+   15,
+   13,
+   0,
+   3,
+   9,
+   14,
+   4,
+   10,
+   12,
+   16,
+   5,
+   11,
+   18,
+   2,
+   1
+  ],
+  "words": 100
+ },
+ "061b9030": {
+  "test": "find",
+  "setup": "names only",
+  "order": [
+   3,
+   2,
+   12,
+   9,
+   10,
+   1,
+   4,
+   15,
+   6,
+   18,
+   7,
+   5,
+   13,
+   0,
+   19,
+   8,
+   14,
+   17,
+   11,
+   16
+  ],
+  "words": 100
+ },
+ "f4767f26": {
+  "test": "find",
+  "setup": "described",
+  "order": [
+   3,
+   0,
+   1,
+   13,
+   15,
+   16,
+   9,
+   17,
+   12,
+   6,
+   7,
+   2,
+   14,
+   18,
+   8,
+   11,
+   4,
+   19,
+   10,
+   5
+  ],
+  "words": 645
+ },
+ "f0caeef0": {
+  "test": "find",
+  "setup": "described",
+  "order": [
+   2,
+   0,
+   1,
+   3,
+   6,
+   11,
+   18,
+   10,
+   9,
+   13,
+   5,
+   19,
+   8,
+   17,
+   4,
+   15,
+   7,
+   16,
+   14,
+   12
+  ],
+  "words": 645
+ },
+ "531d6460": {
+  "test": "two",
+  "setup": "two branches",
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 60,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-17",
+    "last": "Checked by KI-17",
+    "bullet": "-"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-63",
+    "last": "Checked by EV-63",
+    "bullet": "-"
+   }
+  ],
+  "words": 161
+ },
+ "d08f1bb2": {
+  "test": "two",
+  "setup": "long300",
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 60,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-17",
+    "last": "Checked by KI-17",
+    "bullet": "-"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-63",
+    "last": "Checked by EV-63",
+    "bullet": "-"
+   }
+  ],
+  "words": 2101
+ },
+ "b3172062": {
+  "test": "two",
+  "setup": "two branches",
+  "want": [
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "14.30",
+    "limit": 70,
+    "phrase": "Bring your own cup",
+    "banned": "delicious",
+    "first": "Service note SE-44",
+    "last": "Checked by SE-44",
+    "bullet": "+"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2:30 pm",
+    "limit": 80,
+    "phrase": "Cards are welcome",
+    "banned": "new",
+    "first": "Website note WE-57",
+    "last": "Checked by WE-57",
+    "bullet": "-"
+   }
+  ],
+  "words": 163
+ },
+ "d5c44a4e": {
+  "test": "two",
+  "setup": "long300",
+  "want": [
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "14.30",
+    "limit": 70,
+    "phrase": "Bring your own cup",
+    "banned": "delicious",
+    "first": "Service note SE-44",
+    "last": "Checked by SE-44",
+    "bullet": "+"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2:30 pm",
+    "limit": 80,
+    "phrase": "Cards are welcome",
+    "banned": "new",
+    "first": "Website note WE-57",
+    "last": "Checked by WE-57",
+    "bullet": "-"
+   }
+  ],
+  "words": 2101
+ },
+ "2a838af8": {
+  "test": "two",
+  "setup": "two branches",
+  "want": [
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "2.30 p.m.",
+    "limit": 60,
+    "phrase": "Tables can be reserved",
+    "banned": "best",
+    "first": "Delivery note DE-97",
+    "last": "Checked by DE-97",
+    "bullet": "-"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 60,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-45",
+    "last": "Checked by KI-45",
+    "bullet": "-"
+   }
+  ],
+  "words": 163
+ },
+ "e06f291b": {
+  "test": "two",
+  "setup": "long300",
+  "want": [
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "2.30 p.m.",
+    "limit": 60,
+    "phrase": "Tables can be reserved",
+    "banned": "best",
+    "first": "Delivery note DE-97",
+    "last": "Checked by DE-97",
+    "bullet": "-"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 60,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-45",
+    "last": "Checked by KI-45",
+    "bullet": "-"
+   }
+  ],
+  "words": 2101
+ },
+ "e86ec9c6": {
+  "test": "two",
+  "setup": "two branches",
+  "want": [
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Lost items are kept for a week",
+    "banned": "new",
+    "first": "Social note SO-129",
+    "last": "Checked by SO-129",
+    "bullet": "•"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2.30 p.m.",
+    "limit": 80,
+    "phrase": "Tap water is free",
+    "banned": "special",
+    "first": "Shop note SH-142",
+    "last": "Checked by SH-142",
+    "bullet": "+"
+   }
+  ],
+  "words": 168
+ },
+ "9dc8db48": {
+  "test": "two",
+  "setup": "long300",
+  "want": [
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Lost items are kept for a week",
+    "banned": "new",
+    "first": "Social note SO-129",
+    "last": "Checked by SO-129",
+    "bullet": "•"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2.30 p.m.",
+    "limit": 80,
+    "phrase": "Tap water is free",
+    "banned": "special",
+    "first": "Shop note SH-142",
+    "last": "Checked by SH-142",
+    "bullet": "+"
+   }
+  ],
+  "words": 2101
+ },
+ "44a4a8f6": {
+  "test": "two",
+  "setup": "two branches",
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 90,
+    "phrase": "The lift is on the left",
+    "banned": "best",
+    "first": "Cleaning note CL-141",
+    "last": "Checked by CL-141",
+    "bullet": "•"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2.30 p.m.",
+    "limit": 70,
+    "phrase": "Wifi is free",
+    "banned": "fresh",
+    "first": "Training note TR-82",
+    "last": "Checked by TR-82",
+    "bullet": "*"
+   }
+  ],
+  "words": 165
+ },
+ "c5e2486c": {
+  "test": "two",
+  "setup": "long300",
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 90,
+    "phrase": "The lift is on the left",
+    "banned": "best",
+    "first": "Cleaning note CL-141",
+    "last": "Checked by CL-141",
+    "bullet": "•"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2.30 p.m.",
+    "limit": 70,
+    "phrase": "Wifi is free",
+    "banned": "fresh",
+    "first": "Training note TR-82",
+    "last": "Checked by TR-82",
+    "bullet": "*"
+   }
+  ],
+  "words": 2101
+ },
+ "e9500ec9": {
+  "test": "two",
+  "setup": "two branches",
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 80,
+    "phrase": "Please keep your receipt",
+    "banned": "delicious",
+    "first": "Suppliers note SU-95",
+    "last": "Checked by SU-95",
+    "bullet": "•"
+   },
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "2.30 p.m.",
+    "limit": 80,
+    "phrase": "Tables can be reserved",
+    "banned": "best",
+    "first": "Delivery note DE-76",
+    "last": "Checked by DE-76",
+    "bullet": "*"
+   }
+  ],
+  "words": 162
+ },
+ "7ad1f45a": {
+  "test": "two",
+  "setup": "long300",
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 80,
+    "phrase": "Please keep your receipt",
+    "banned": "delicious",
+    "first": "Suppliers note SU-95",
+    "last": "Checked by SU-95",
+    "bullet": "•"
+   },
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "2.30 p.m.",
+    "limit": 80,
+    "phrase": "Tables can be reserved",
+    "banned": "best",
+    "first": "Delivery note DE-76",
+    "last": "Checked by DE-76",
+    "bullet": "*"
+   }
+  ],
+  "words": 2101
+ }
+}

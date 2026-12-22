@@ -1,6 +1,7 @@
-"""Print the rules for one topic, from global down to the topic itself.
+"""Print the rules for a topic, from global down to the topic itself.
 
 Usage: python scripts/resolve.py <topic or other name>
+       python scripts/resolve.py bread, orders      (several topics)
 """
 import re
 import sys
@@ -27,16 +28,23 @@ def branch(path):
     return list(dict.fromkeys(folders))
 
 
+def find(query):
+    """Return the one topic that goes by this name, or stop with a list of topics."""
+    name = query.strip().strip("/").casefold()
+    hits = [path for path, names in topics() if name in names]
+    if len(hits) != 1:
+        known = ", ".join(path for path, _ in topics())
+        sys.exit(f"No single topic called '{name}'. Topics: {known}")
+    return hits[0]
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    query = " ".join(sys.argv[1:]).strip().strip("/").casefold()
-    hits = [path for path, names in topics() if query in names]
-    if len(hits) != 1:
-        known = ", ".join(path for path, _ in topics())
-        sys.exit(f"No single topic called '{query}'. Topics: {known}")
-    for folder in branch(hits[0]):
+    # Several topics share their upper levels, so each folder is printed only once.
+    folders = [folder for query in " ".join(sys.argv[1:]).split(",") for folder in branch(find(query))]
+    for folder in dict.fromkeys(folders):
         text = (ROOT / folder / "CONVENTIONS.md").read_text(encoding="utf-8")
         print(f"--- {folder} ---\n{text.strip()}\n")
 

@@ -1,0 +1,42 @@
+You write short texts for a café.
+
+Follow the rules of each notice's own topic: global, then the area, then the topic itself. If two rules disagree, the more specific one wins.
+
+## global
+- Never use exclamation marks.
+- Mention the name Café Example once.
+- Write dates like 2027-03-05.
+- Write prices like EUR 4.50.
+- Write times like 14:30.
+- Use at most 100 words.
+
+## social
+- Write prices like €4.50.
+- Include the sentence: Lost items are kept for a week.
+- Never use the word "new".
+- Write dates like 5 March 2027.
+
+## shop
+- Write prices like 4.50 euros.
+- Include the sentence: Tap water is free.
+- Never use the word "special".
+- Write dates like Mar 5, 2027.
+
+## social/holidays
+- The first line is: Social note SO-129
+- The last line is: Checked by SO-129
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## shop/holidays
+- The first line is: Shop note SH-142
+- The last line is: Checked by SH-142
+- Start list items with +
+- Write times like 2.30 p.m..
+- Use at most 80 words.
+
+Task: write two separate customer notices in English, with a line of ===== between them.
+Notice 1, topic social/holidays: a photo contest.
+Notice 2, topic shop/holidays: a gift box.
+Both start on the fifth of March 2027 at half past two in the afternoon and cost four and a half euros. Say the date, the time and the price as numbers. Each notice has a list of exactly three things the customer gets.

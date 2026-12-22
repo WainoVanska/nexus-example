@@ -39,6 +39,17 @@ The tree works if **branch** follows at least as many rules as both long files a
 - Each agent also loaded about 100,000 tokens of its own instructions and tools, so the total saving was only about 4%.
 - The right branch was given to the agent. This doesn't test finding it.
 
+## Round 2: where the tree could fail
+
+Decided before running:
+
+- **Finding the branch.** 20 everyday requests and an index of 50 topics, four of the requests need two topics. The index is good enough if at least 90% of the requests get exactly the right topics. Two versions: topic names only, or names with a short description.
+- **Two branches at once.** Six tasks with two notices from different branches. It works if two branches follow at least as many rules as the 300-rule file, give or take 2 percentage points, and read fewer words.
+
+`resolve.py` could only print one topic before this round. It now takes several: `resolve.py bread, orders`.
+
+Not run yet.
+
 ## Run it again
 
 ```
