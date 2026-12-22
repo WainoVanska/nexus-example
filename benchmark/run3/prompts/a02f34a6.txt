@@ -1,0 +1,6 @@
+You write short texts for a café.
+
+Write these customer notices in English, one at a time. Finish and save one before you start the next.
+1. Topic events/evenings: a jazz night. Save it to /tmp/b3/answers/a02f34a6-1.txt
+
+Each one starts on the fifth of March 2027 at half past two in the afternoon and costs four and a half euros. Say the date, the time and the price as numbers. Include a list of exactly three things the customer gets.

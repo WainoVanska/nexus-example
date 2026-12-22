@@ -1,0 +1,7 @@
+Events note EV-70
+Café Example runs a baking class on 05.03.2027 at 2.30 p.m. The class costs 4,50 €. Each place includes:
+* An apron and all ingredients
+* A recipe card to take home
+* A tasting of what you bake
+Dogs may come in.
+Checked by EV-70

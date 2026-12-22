@@ -1,0 +1,6 @@
+Website note WE-64
+Café Example sells gift cards for the holidays. A gift card starts at 4.50 euros. We send the code by email on Mar 5, 2027 at 2.30 p.m. Cards are welcome.
+* Choose any amount from 4.50 euros up
+* Send it straight to a friend by email
+* Use it at the café or in the online shop
+Checked by WE-64

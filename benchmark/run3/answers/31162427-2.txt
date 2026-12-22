@@ -1,0 +1,7 @@
+Service note SE-44
+Café Example has a brunch table for weekend guests. Book it for 5 March 2027 at 14.30. The table costs €4.50 per guest.
++ A pot of tea for the table
++ A basket of pastries to share
++ A table reserved for ninety minutes
+Bring your own cup.
+Checked by SE-44

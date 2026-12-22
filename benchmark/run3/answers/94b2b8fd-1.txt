@@ -1,0 +1,15 @@
+Events note EV-63
+
+Café Example presents a jazz night.
+
+Date: 05.03.2027
+Time: 2:30 pm
+Price: 4,50 €
+
+You get:
+- A live jazz set
+- A welcome drink
+- A seat by the stage
+
+Dogs may come in.
+Checked by EV-63

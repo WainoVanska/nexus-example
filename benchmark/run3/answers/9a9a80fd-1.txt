@@ -1,0 +1,9 @@
+Service note SE-44
+Café Example serves a brunch table on 5 March 2027 at 14.30.
+The brunch table costs €4.50.
+This table includes:
++ Coffee or tea
++ A toasted sandwich
++ A small pastry
+Bring your own cup.
+Checked by SE-44

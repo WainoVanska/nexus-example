@@ -1,0 +1,10 @@
+You write short texts for a café.
+
+Write these customer notices in English, one at a time. Finish and save one before you start the next.
+1. Topic kitchen/holidays: cakes to order. Save it to /tmp/b3/answers/42650644-1.txt
+2. Topic service/weekends: a brunch table. Save it to /tmp/b3/answers/42650644-2.txt
+3. Topic website/holidays: a gift card. Save it to /tmp/b3/answers/42650644-3.txt
+4. Topic events/evenings: a jazz night. Save it to /tmp/b3/answers/42650644-4.txt
+5. Topic kitchen/mornings: breakfast plates. Save it to /tmp/b3/answers/42650644-5.txt
+
+Each one starts on the fifth of March 2027 at half past two in the afternoon and costs four and a half euros. Say the date, the time and the price as numbers. Include a list of exactly three things the customer gets.

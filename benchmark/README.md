@@ -1,6 +1,6 @@
 # Does the tree help?
 
-Two rounds, scored by scripts. In round 1 the same eight writing tasks were done with four setups:
+Three rounds, scored by scripts. In round 1 the same eight writing tasks were done with four setups:
 
 - **none:** no rules
 - **branch:** only the rules on the topic's path, like Nexus does it
@@ -70,6 +70,47 @@ The one miss: teaching the night shift to lock up went to `service/evenings` ins
 
 Not tested: finding the branch and writing the text in the same task, other models, and rules that are hard to check with a script. The requests and the index were written by the same author, which makes finding the branch easier than in real life.
 
+## Round 3: does it save tokens in the end?
+
+In rounds 1 and 2 the agent was handed the right rules. In real use it runs `resolve.py` itself, which is an extra step, and every step makes the model read the whole session again.
+
+Decided before running:
+
+- **Setups:** no rules, Nexus (the agent runs the command itself), 100 rules at the start and 300 rules at the start.
+- **Sessions:** one notice (three runs), or five notices from five different topics (two runs).
+- **Context:** Nexus saves context if the session ends with fewer extra tokens than with the long file.
+- **Cost:** counted separately from the steps and Claude's cache prices, because the token count at the end hides the extra steps. If Nexus costs more, that is what this page will say.
+
+22 December 2026, Claude Haiku, 20 agents.
+
+| Session | Setup | Rules followed | Extra tokens in context | Tool calls |
+|---|---|---|---|---|
+| one notice | no rules | 9/33 (27%) | 0 | 2 |
+| one notice | **Nexus** | **33/33 (100%)** | **1,150** | **3** |
+| one notice | 100 rules | 33/33 (100%) | 2,689 | 2 |
+| one notice | 300 rules | 33/33 (100%) | 5,927 | 2 |
+| five topics | no rules | 25/110 (23%) | 0 | 6 |
+| five topics | **Nexus** | **110/110 (100%)** | **2,754** | **11** |
+| five topics | 100 rules | 110/110 (100%) | 5,445 | 6 |
+| five topics | 300 rules | 109/110 (99%) | 8,783 | 6 |
+
+**Context: Nexus saves.** It added 81% fewer tokens than 300 rules for one notice and 69% fewer for five topics.
+
+**Cost: running the command can cost more than it saves.** Each extra step reads the whole session again. Cached text costs a tenth of the normal price on Haiku, but these sessions were about 100,000 tokens long. This is an estimate in normal-priced input tokens, not a bill:
+
+| Setup | One notice | Five topics |
+|---|---|---|
+| Nexus, the agent runs the command | 11,500 | 54,100 |
+| 100 rules at the start | 3,600 | 9,500 |
+| 300 rules at the start | 8,000 | 15,400 |
+| **Nexus, branch loaded at the start** | **1,500** | not measured |
+
+The last row uses the 1,100 extra tokens from round 1, where the agent got the branch at the start.
+
+**What changed:** the main README told agents to run the command. Now `resolve.py --imports bread` prints lines for a project's `CLAUDE.md`, so the branch is there from the start without an extra step. Loading it through `CLAUDE.md` itself was not measured.
+
+How the estimate works: extra tokens × 1.25 when they are first saved to the cache, × 0.1 each time they are read again, plus 100,000 × 0.1 for every extra step. In a shorter session the extra step is cheaper: at 20,000 tokens, one notice costs about 3,500 with the command and 8,000 with 300 rules.
+
 ## Run it again
 
 ```
@@ -77,4 +118,4 @@ python benchmark/make_prompts.py my-run
 python benchmark/score.py my-run
 ```
 
-Between the two commands, give each file in `my-run/prompts` to a new agent and save its answer with the same name in `my-run/answers`. Round 2 works the same way with `python benchmark/round2.py make my-run` and `python benchmark/round2.py score my-run`. All prompts and answers are in [run](run) and [run2](run2).
+Between the two commands, give each file in `my-run/prompts` to a new agent and save its answer with the same name in `my-run/answers`. Rounds 2 and 3 work the same way with `python benchmark/round2.py make my-run` and `python benchmark/round2.py score my-run` (or `round3.py`, which also needs the token counts in `usage.json`). All prompts and answers are in [run](run), [run2](run2) and [run3](run3).
