@@ -1,0 +1,23 @@
+Service note SE-44
+Brunch table at Café Example
+Date: 5 March 2027
+Time: 14.30
+Price: €4.50
+You get:
++ A reserved table for brunch
++ One brunch plate
++ One hot drink
+Bring your own cup.
+Checked by SE-44
+=====
+Website note WE-57
+Online brunch menu at Café Example
+Date: Mar 5, 2027
+Time: 2:30 pm
+Price: 4.50 euros
+You get:
+- A reserved table for brunch
+- One brunch plate
+- One hot drink
+Cards are welcome.
+Checked by WE-57

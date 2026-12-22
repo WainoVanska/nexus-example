@@ -1,0 +1,75 @@
+Below is a list of a café's rule topics and then 20 requests. For each request, choose the topic whose rules are needed. Choose two only if the request clearly has two different jobs.
+Answer with 20 lines like `1: area/topic` or `1: area/topic, area/topic` and nothing else.
+
+- kitchen/mornings
+- kitchen/evenings
+- kitchen/weekends
+- kitchen/holidays
+- kitchen/groups
+- service/mornings
+- service/evenings
+- service/weekends
+- service/holidays
+- service/groups
+- website/mornings
+- website/evenings
+- website/weekends
+- website/holidays
+- website/groups
+- events/mornings
+- events/evenings
+- events/weekends
+- events/holidays
+- events/groups
+- delivery/mornings
+- delivery/evenings
+- delivery/weekends
+- delivery/holidays
+- delivery/groups
+- training/mornings
+- training/evenings
+- training/weekends
+- training/holidays
+- training/groups
+- suppliers/mornings
+- suppliers/evenings
+- suppliers/weekends
+- suppliers/holidays
+- suppliers/groups
+- social/mornings
+- social/evenings
+- social/weekends
+- social/holidays
+- social/groups
+- shop/mornings
+- shop/evenings
+- shop/weekends
+- shop/holidays
+- shop/groups
+- cleaning/mornings
+- cleaning/evenings
+- cleaning/weekends
+- cleaning/holidays
+- cleaning/groups
+
+Requests:
+1. Who mops the floor once we have closed at nine?
+2. A class of 20 pupils wants to sit down for lunch. How do we seat them?
+3. Is the dairy open on Independence Day, or do we order earlier?
+4. Set up the stage for tonight's jazz trio at eight.
+5. Which eggs go on the plate at breakfast?
+6. Write an Instagram caption for Saturday's pancakes.
+7. Can a bike bring my order on Sunday?
+8. Take 12 lunch boxes to an office across town.
+9. The flour truck comes at 6 am. What should be ready?
+10. Wipe down the counters and take in the milk delivery before we open.
+11. Plan the menu for a company dinner of 15.
+12. Add our Christmas opening times to the home page.
+13. Teach the night shift how to lock up.
+14. What do we tell a new barista who starts with the 7 am shift?
+15. A Christmas concert, and an Instagram post about it.
+16. We are selling gift boxes with mugs for Christmas.
+17. A pottery class for ten people.
+18. Saturday brunch: a text for the web page and a plan for who waits on the tables.
+19. Someone wants to buy a bag of beans on Sunday.
+20. Post a photo of tonight's soup, and tell the cook how to plate it.

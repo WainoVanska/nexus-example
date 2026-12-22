@@ -1,0 +1,42 @@
+You write short texts for a café.
+
+Follow the rules of each notice's own topic: global, then the area, then the topic itself. If two rules disagree, the more specific one wins.
+
+## global
+- Never use exclamation marks.
+- Mention the name Café Example once.
+- Write dates like 2027-03-05.
+- Write prices like EUR 4.50.
+- Write times like 14:30.
+- Use at most 100 words.
+
+## suppliers
+- Write prices like 4,50 €.
+- Include the sentence: Please keep your receipt.
+- Never use the word "delicious".
+- Write dates like 05.03.2027.
+
+## delivery
+- Write prices like €4.50.
+- Include the sentence: Tables can be reserved.
+- Never use the word "best".
+- Write dates like 5 March 2027.
+
+## suppliers/mornings
+- The first line is: Suppliers note SU-95
+- The last line is: Checked by SU-95
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## delivery/evenings
+- The first line is: Delivery note DE-76
+- The last line is: Checked by DE-76
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 80 words.
+
+Task: write two separate customer notices in English, with a line of ===== between them.
+Notice 1, topic suppliers/mornings: a farm visit.
+Notice 2, topic delivery/evenings: evening deliveries.
+Both start on the fifth of March 2027 at half past two in the afternoon and cost four and a half euros. Say the date, the time and the price as numbers. Each notice has a list of exactly three things the customer gets.

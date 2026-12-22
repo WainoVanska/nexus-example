@@ -1,0 +1,426 @@
+You write short texts for a café.
+
+Follow the rules of each notice's own topic: global, then the area, then the topic itself. If two rules disagree, the more specific one wins.
+
+## global
+- Never use exclamation marks.
+- Mention the name Café Example once.
+- Write dates like 2027-03-05.
+- Write prices like EUR 4.50.
+- Write times like 14:30.
+- Use at most 100 words.
+
+## kitchen
+- Write prices like 4,50 €.
+- Include the sentence: Ask us about allergens.
+- Never use the word "fresh".
+- Write dates like 05.03.2027.
+
+## kitchen/mornings
+- The first line is: Kitchen note KI-17
+- The last line is: Checked by KI-17
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## kitchen/evenings
+- The first line is: Kitchen note KI-24
+- The last line is: Checked by KI-24
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## kitchen/weekends
+- The first line is: Kitchen note KI-31
+- The last line is: Checked by KI-31
+- Start list items with •
+- Write times like 2.30 p.m..
+- Use at most 60 words.
+
+## kitchen/holidays
+- The first line is: Kitchen note KI-38
+- The last line is: Checked by KI-38
+- Start list items with +
+- Write times like 14.30.
+- Use at most 80 words.
+
+## kitchen/groups
+- The first line is: Kitchen note KI-45
+- The last line is: Checked by KI-45
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## service
+- Write prices like €4.50.
+- Include the sentence: Bring your own cup.
+- Never use the word "delicious".
+- Write dates like 5 March 2027.
+
+## service/mornings
+- The first line is: Service note SE-30
+- The last line is: Checked by SE-30
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## service/evenings
+- The first line is: Service note SE-37
+- The last line is: Checked by SE-37
+- Start list items with •
+- Write times like 2.30 p.m..
+- Use at most 90 words.
+
+## service/weekends
+- The first line is: Service note SE-44
+- The last line is: Checked by SE-44
+- Start list items with +
+- Write times like 14.30.
+- Use at most 70 words.
+
+## service/holidays
+- The first line is: Service note SE-51
+- The last line is: Checked by SE-51
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## service/groups
+- The first line is: Service note SE-58
+- The last line is: Checked by SE-58
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 70 words.
+
+## website
+- Write prices like 4.50 euros.
+- Include the sentence: Cards are welcome.
+- Never use the word "new".
+- Write dates like Mar 5, 2027.
+
+## website/mornings
+- The first line is: Website note WE-43
+- The last line is: Checked by WE-43
+- Start list items with •
+- Write times like 2.30 p.m..
+- Use at most 80 words.
+
+## website/evenings
+- The first line is: Website note WE-50
+- The last line is: Checked by WE-50
+- Start list items with +
+- Write times like 14.30.
+- Use at most 60 words.
+
+## website/weekends
+- The first line is: Website note WE-57
+- The last line is: Checked by WE-57
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## website/holidays
+- The first line is: Website note WE-64
+- The last line is: Checked by WE-64
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 60 words.
+
+## website/groups
+- The first line is: Website note WE-71
+- The last line is: Checked by WE-71
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## events
+- Write prices like 4,50 €.
+- Include the sentence: Dogs may come in.
+- Never use the word "special".
+- Write dates like 05.03.2027.
+
+## events/mornings
+- The first line is: Events note EV-56
+- The last line is: Checked by EV-56
+- Start list items with +
+- Write times like 14.30.
+- Use at most 90 words.
+
+## events/evenings
+- The first line is: Events note EV-63
+- The last line is: Checked by EV-63
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## events/weekends
+- The first line is: Events note EV-70
+- The last line is: Checked by EV-70
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 90 words.
+
+## events/holidays
+- The first line is: Events note EV-77
+- The last line is: Checked by EV-77
+- Start list items with •
+- Write times like 14.30.
+- Use at most 70 words.
+
+## events/groups
+- The first line is: Events note EV-84
+- The last line is: Checked by EV-84
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## delivery
+- Write prices like €4.50.
+- Include the sentence: Tables can be reserved.
+- Never use the word "best".
+- Write dates like 5 March 2027.
+
+## delivery/mornings
+- The first line is: Delivery note DE-69
+- The last line is: Checked by DE-69
+- Start list items with -
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## delivery/evenings
+- The first line is: Delivery note DE-76
+- The last line is: Checked by DE-76
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 80 words.
+
+## delivery/weekends
+- The first line is: Delivery note DE-83
+- The last line is: Checked by DE-83
+- Start list items with •
+- Write times like 14.30.
+- Use at most 60 words.
+
+## delivery/holidays
+- The first line is: Delivery note DE-90
+- The last line is: Checked by DE-90
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## delivery/groups
+- The first line is: Delivery note DE-97
+- The last line is: Checked by DE-97
+- Start list items with -
+- Write times like 2.30 p.m..
+- Use at most 60 words.
+
+## training
+- Write prices like 4.50 euros.
+- Include the sentence: Wifi is free.
+- Never use the word "fresh".
+- Write dates like Mar 5, 2027.
+
+## training/mornings
+- The first line is: Training note TR-82
+- The last line is: Checked by TR-82
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 70 words.
+
+## training/evenings
+- The first line is: Training note TR-89
+- The last line is: Checked by TR-89
+- Start list items with •
+- Write times like 14.30.
+- Use at most 90 words.
+
+## training/weekends
+- The first line is: Training note TR-96
+- The last line is: Checked by TR-96
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## training/holidays
+- The first line is: Training note TR-103
+- The last line is: Checked by TR-103
+- Start list items with -
+- Write times like 2.30 p.m..
+- Use at most 90 words.
+
+## training/groups
+- The first line is: Training note TR-110
+- The last line is: Checked by TR-110
+- Start list items with *
+- Write times like 14.30.
+- Use at most 70 words.
+
+## suppliers
+- Write prices like 4,50 €.
+- Include the sentence: Please keep your receipt.
+- Never use the word "delicious".
+- Write dates like 05.03.2027.
+
+## suppliers/mornings
+- The first line is: Suppliers note SU-95
+- The last line is: Checked by SU-95
+- Start list items with •
+- Write times like 14.30.
+- Use at most 80 words.
+
+## suppliers/evenings
+- The first line is: Suppliers note SU-102
+- The last line is: Checked by SU-102
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## suppliers/weekends
+- The first line is: Suppliers note SU-109
+- The last line is: Checked by SU-109
+- Start list items with -
+- Write times like 2.30 p.m..
+- Use at most 80 words.
+
+## suppliers/holidays
+- The first line is: Suppliers note SU-116
+- The last line is: Checked by SU-116
+- Start list items with *
+- Write times like 14.30.
+- Use at most 60 words.
+
+## suppliers/groups
+- The first line is: Suppliers note SU-123
+- The last line is: Checked by SU-123
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 80 words.
+
+## social
+- Write prices like €4.50.
+- Include the sentence: Lost items are kept for a week.
+- Never use the word "new".
+- Write dates like 5 March 2027.
+
+## social/mornings
+- The first line is: Social note SO-108
+- The last line is: Checked by SO-108
+- Start list items with +
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## social/evenings
+- The first line is: Social note SO-115
+- The last line is: Checked by SO-115
+- Start list items with -
+- Write times like 2.30 p.m..
+- Use at most 70 words.
+
+## social/weekends
+- The first line is: Social note SO-122
+- The last line is: Checked by SO-122
+- Start list items with *
+- Write times like 14.30.
+- Use at most 90 words.
+
+## social/holidays
+- The first line is: Social note SO-129
+- The last line is: Checked by SO-129
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+## social/groups
+- The first line is: Social note SO-136
+- The last line is: Checked by SO-136
+- Start list items with +
+- Write times like 2.30 p.m..
+- Use at most 90 words.
+
+## shop
+- Write prices like 4.50 euros.
+- Include the sentence: Tap water is free.
+- Never use the word "special".
+- Write dates like Mar 5, 2027.
+
+## shop/mornings
+- The first line is: Shop note SH-121
+- The last line is: Checked by SH-121
+- Start list items with -
+- Write times like 2.30 p.m..
+- Use at most 60 words.
+
+## shop/evenings
+- The first line is: Shop note SH-128
+- The last line is: Checked by SH-128
+- Start list items with *
+- Write times like 14.30.
+- Use at most 80 words.
+
+## shop/weekends
+- The first line is: Shop note SH-135
+- The last line is: Checked by SH-135
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 60 words.
+
+## shop/holidays
+- The first line is: Shop note SH-142
+- The last line is: Checked by SH-142
+- Start list items with +
+- Write times like 2.30 p.m..
+- Use at most 80 words.
+
+## shop/groups
+- The first line is: Shop note SH-149
+- The last line is: Checked by SH-149
+- Start list items with -
+- Write times like 14.30.
+- Use at most 60 words.
+
+## cleaning
+- Write prices like 4,50 €.
+- Include the sentence: The lift is on the left.
+- Never use the word "best".
+- Write dates like 05.03.2027.
+
+## cleaning/mornings
+- The first line is: Cleaning note CL-134
+- The last line is: Checked by CL-134
+- Start list items with *
+- Write times like 14.30.
+- Use at most 70 words.
+
+## cleaning/evenings
+- The first line is: Cleaning note CL-141
+- The last line is: Checked by CL-141
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## cleaning/weekends
+- The first line is: Cleaning note CL-148
+- The last line is: Checked by CL-148
+- Start list items with +
+- Write times like 2.30 p.m..
+- Use at most 70 words.
+
+## cleaning/holidays
+- The first line is: Cleaning note CL-155
+- The last line is: Checked by CL-155
+- Start list items with -
+- Write times like 14.30.
+- Use at most 90 words.
+
+## cleaning/groups
+- The first line is: Cleaning note CL-162
+- The last line is: Checked by CL-162
+- Start list items with *
+- Write times like 2:30 pm.
+- Use at most 70 words.
+
+Task: write two separate customer notices in English, with a line of ===== between them.
+Notice 1, topic service/weekends: a brunch table.
+Notice 2, topic website/weekends: an online brunch menu.
+Both start on the fifth of March 2027 at half past two in the afternoon and cost four and a half euros. Say the date, the time and the price as numbers. Each notice has a list of exactly three things the customer gets.

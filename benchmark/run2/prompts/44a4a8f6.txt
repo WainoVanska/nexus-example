@@ -1,0 +1,42 @@
+You write short texts for a café.
+
+Follow the rules of each notice's own topic: global, then the area, then the topic itself. If two rules disagree, the more specific one wins.
+
+## global
+- Never use exclamation marks.
+- Mention the name Café Example once.
+- Write dates like 2027-03-05.
+- Write prices like EUR 4.50.
+- Write times like 14:30.
+- Use at most 100 words.
+
+## cleaning
+- Write prices like 4,50 €.
+- Include the sentence: The lift is on the left.
+- Never use the word "best".
+- Write dates like 05.03.2027.
+
+## training
+- Write prices like 4.50 euros.
+- Include the sentence: Wifi is free.
+- Never use the word "fresh".
+- Write dates like Mar 5, 2027.
+
+## cleaning/evenings
+- The first line is: Cleaning note CL-141
+- The last line is: Checked by CL-141
+- Start list items with •
+- Write times like 2:30 pm.
+- Use at most 90 words.
+
+## training/mornings
+- The first line is: Training note TR-82
+- The last line is: Checked by TR-82
+- Start list items with *
+- Write times like 2.30 p.m..
+- Use at most 70 words.
+
+Task: write two separate customer notices in English, with a line of ===== between them.
+Notice 1, topic cleaning/evenings: a cleaning day for volunteers.
+Notice 2, topic training/mornings: a barista course.
+Both start on the fifth of March 2027 at half past two in the afternoon and cost four and a half euros. Say the date, the time and the price as numbers. Each notice has a list of exactly three things the customer gets.

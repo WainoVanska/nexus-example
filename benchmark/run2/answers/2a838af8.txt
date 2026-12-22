@@ -1,0 +1,19 @@
+Delivery note DE-97
+Lunch boxes for your office, prepared by Café Example.
+Delivery starts on 5 March 2027 at 2.30 p.m. The price is €4.50 per box.
+Your order includes:
+- One lunch box with a main dish
+- One drink
+- One piece of fruit
+Tables can be reserved.
+Checked by DE-97
+=====
+Kitchen note KI-45
+Group dinner at Café Example.
+Starts 05.03.2027 at 2:30 pm. The price is 4,50 € per person.
+Your group receives:
+- A three-course menu
+- Bread and a choice of soup or salad
+- Coffee or tea to finish
+Ask us about allergens.
+Checked by KI-45

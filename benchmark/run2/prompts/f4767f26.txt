@@ -1,0 +1,75 @@
+Below is a list of a café's rule topics and then 20 requests. For each request, choose the topic whose rules are needed. Choose two only if the request clearly has two different jobs.
+Answer with 20 lines like `1: area/topic` or `1: area/topic, area/topic` and nothing else.
+
+- kitchen/mornings — "food" — cooking and serving food, before noon
+- kitchen/evenings — "food" — cooking and serving food, after 17
+- kitchen/weekends — "food" — cooking and serving food, Saturday and Sunday
+- kitchen/holidays — "food" — cooking and serving food, public holidays and Christmas
+- kitchen/groups — "food" — cooking and serving food, parties of eight or more
+- service/mornings — "customers" — serving people at the tables, before noon
+- service/evenings — "customers" — serving people at the tables, after 17
+- service/weekends — "customers" — serving people at the tables, Saturday and Sunday
+- service/holidays — "customers" — serving people at the tables, public holidays and Christmas
+- service/groups — "customers" — serving people at the tables, parties of eight or more
+- website/mornings — "site" — texts on our web pages, before noon
+- website/evenings — "site" — texts on our web pages, after 17
+- website/weekends — "site" — texts on our web pages, Saturday and Sunday
+- website/holidays — "site" — texts on our web pages, public holidays and Christmas
+- website/groups — "site" — texts on our web pages, parties of eight or more
+- events/mornings — "shows" — concerts, classes and other events, before noon
+- events/evenings — "shows" — concerts, classes and other events, after 17
+- events/weekends — "shows" — concerts, classes and other events, Saturday and Sunday
+- events/holidays — "shows" — concerts, classes and other events, public holidays and Christmas
+- events/groups — "shows" — concerts, classes and other events, parties of eight or more
+- delivery/mornings — "couriers" — orders taken to the customer, before noon
+- delivery/evenings — "couriers" — orders taken to the customer, after 17
+- delivery/weekends — "couriers" — orders taken to the customer, Saturday and Sunday
+- delivery/holidays — "couriers" — orders taken to the customer, public holidays and Christmas
+- delivery/groups — "couriers" — orders taken to the customer, parties of eight or more
+- training/mornings — "onboarding" — teaching the staff, before noon
+- training/evenings — "onboarding" — teaching the staff, after 17
+- training/weekends — "onboarding" — teaching the staff, Saturday and Sunday
+- training/holidays — "onboarding" — teaching the staff, public holidays and Christmas
+- training/groups — "onboarding" — teaching the staff, parties of eight or more
+- suppliers/mornings — "wholesale" — companies we buy from, before noon
+- suppliers/evenings — "wholesale" — companies we buy from, after 17
+- suppliers/weekends — "wholesale" — companies we buy from, Saturday and Sunday
+- suppliers/holidays — "wholesale" — companies we buy from, public holidays and Christmas
+- suppliers/groups — "wholesale" — companies we buy from, parties of eight or more
+- social/mornings — "posts" — Instagram and other channels, before noon
+- social/evenings — "posts" — Instagram and other channels, after 17
+- social/weekends — "posts" — Instagram and other channels, Saturday and Sunday
+- social/holidays — "posts" — Instagram and other channels, public holidays and Christmas
+- social/groups — "posts" — Instagram and other channels, parties of eight or more
+- shop/mornings — "retail" — beans, mugs and other things to take home, before noon
+- shop/evenings — "retail" — beans, mugs and other things to take home, after 17
+- shop/weekends — "retail" — beans, mugs and other things to take home, Saturday and Sunday
+- shop/holidays — "retail" — beans, mugs and other things to take home, public holidays and Christmas
+- shop/groups — "retail" — beans, mugs and other things to take home, parties of eight or more
+- cleaning/mornings — "hygiene" — keeping the place clean, before noon
+- cleaning/evenings — "hygiene" — keeping the place clean, after 17
+- cleaning/weekends — "hygiene" — keeping the place clean, Saturday and Sunday
+- cleaning/holidays — "hygiene" — keeping the place clean, public holidays and Christmas
+- cleaning/groups — "hygiene" — keeping the place clean, parties of eight or more
+
+Requests:
+1. Who mops the floor once we have closed at nine?
+2. What do we tell a new barista who starts with the 7 am shift?
+3. Write an Instagram caption for Saturday's pancakes.
+4. Teach the night shift how to lock up.
+5. Take 12 lunch boxes to an office across town.
+6. Post a photo of tonight's soup, and tell the cook how to plate it.
+7. Set up the stage for tonight's jazz trio at eight.
+8. Saturday brunch: a text for the web page and a plan for who waits on the tables.
+9. Is the dairy open on Independence Day, or do we order earlier?
+10. The flour truck comes at 6 am. What should be ready?
+11. Plan the menu for a company dinner of 15.
+12. A class of 20 pupils wants to sit down for lunch. How do we seat them?
+13. A pottery class for ten people.
+14. Wipe down the counters and take in the milk delivery before we open.
+15. We are selling gift boxes with mugs for Christmas.
+16. Someone wants to buy a bag of beans on Sunday.
+17. Can a bike bring my order on Sunday?
+18. A Christmas concert, and an Instagram post about it.
+19. Which eggs go on the plate at breakfast?
+20. Add our Christmas opening times to the home page.

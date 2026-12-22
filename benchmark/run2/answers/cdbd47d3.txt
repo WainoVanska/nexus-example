@@ -1,0 +1,20 @@
+1: kitchen/groups
+2: suppliers/mornings
+3: website/weekends, service/weekends
+4: shop/holidays
+5: events/holidays, social/holidays
+6: delivery/groups
+7: service/evenings
+8: training/mornings
+9: cleaning/evenings
+10: events/evenings
+11: events/groups
+12: delivery/weekends
+13: kitchen/mornings
+14: suppliers/holidays
+15: social/evenings, kitchen/evenings
+16: website/holidays
+17: shop/weekends
+18: cleaning/mornings, suppliers/mornings
+19: service/groups
+20: social/weekends
