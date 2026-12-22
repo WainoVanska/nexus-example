@@ -2,6 +2,7 @@
 
 Usage: python scripts/resolve.py <topic or other name>
        python scripts/resolve.py bread, orders      (several topics)
+       python scripts/resolve.py --imports bread    (lines for a CLAUDE.md)
 """
 import re
 import sys
@@ -40,13 +41,19 @@ def find(query):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    if len(sys.argv) < 2:
+    args = sys.argv[1:]
+    imports = "--imports" in args
+    args = [arg for arg in args if arg != "--imports"]
+    if not args:
         sys.exit(__doc__)
     # Several topics share their upper levels, so each folder is printed only once.
-    folders = [folder for query in " ".join(sys.argv[1:]).split(",") for folder in branch(find(query))]
+    folders = [folder for query in " ".join(args).split(",") for folder in branch(find(query))]
     for folder in dict.fromkeys(folders):
-        text = (ROOT / folder / "CONVENTIONS.md").read_text(encoding="utf-8")
-        print(f"--- {folder} ---\n{text.strip()}\n")
+        file = ROOT / folder / "CONVENTIONS.md"
+        if imports:
+            print(f"@{file.as_posix()}")
+        else:
+            print(f"--- {folder} ---\n{file.read_text(encoding='utf-8').strip()}\n")
 
 
 if __name__ == "__main__":

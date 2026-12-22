@@ -1,0 +1,7 @@
+Kitchen note KI-38
+Holiday cakes can now be ordered at Café Example. The order window opens on 05.03.2027 at 14.30. Each cake costs 4,50 €. You get:
++ a whole sponge cake
++ a message of your choice written on top
++ a pick-up slot on the day you choose
+Ask us about allergens.
+Checked by KI-38

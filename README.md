@@ -35,9 +35,11 @@ Claude Haiku agents wrote the same eight short texts with four different setups.
 
 In a second test, agents picked the right branch from 50 topics in 39 of 40 tries.
 
+**Does it save tokens?** Yes, if the branch is loaded at the start of a session: about 1,100 extra tokens instead of 5,900 with 300 rules. If the agent has to run a command to get the rules, the extra step can cost more than it saves. In a long session the difference is small either way.
+
 **Trade-offs**
 
-- The texts didn't get better, only the reading got shorter.
+- Compared with one long file, the texts didn't get better.
 - A rule in the wrong branch is never read, so someone has to keep the tree tidy.
 - For a few dozen rules, one file is simpler.
 
@@ -76,10 +78,10 @@ python scripts/resolve.py bread, orders    # two branches at once
 python scripts/check.py                    # checks the links and the index
 ```
 
-To use it with an agent, add one line to a project's `CLAUDE.md` or `AGENTS.md`:
+To use it with Claude Code, put the branch in the project's `CLAUDE.md`. This prints the lines to paste:
 
 ```
-Before starting, run `python path/to/nexus-example/scripts/resolve.py bread` and follow the rules it prints.
+python scripts/resolve.py --imports bread
 ```
 
 Built with Claude Code. I designed the structure and approve every rule.
