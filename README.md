@@ -47,4 +47,16 @@ To use it with an agent, add one line to a project's `CLAUDE.md` or `AGENTS.md`:
 Before starting, run `python path/to/nexus-example/scripts/resolve.py bread` and follow the rules it prints.
 ```
 
+## How I use the real one
+
+I revised for a data structures exam with Claude, and rules started to form along the way: draw a picture when it helps, give hints instead of answers, how to use colours. I saved them under `school`. When I started revising for linear algebra, they were already there.
+
+In the background it goes like this:
+
+1. One line in a project tells Claude which branch it belongs to.
+2. A script prints that branch, and Claude follows it.
+3. If something new comes up, it goes to the inbox. I decide later if it becomes a rule.
+
+This also saves tokens. My linear algebra branch is about 500 words, while the whole repo is about 2,600.
+
 Built with Claude Code. I designed the structure and approve every rule.
