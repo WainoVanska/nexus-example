@@ -22,7 +22,7 @@ All my rules are about 950 words. The linear algebra branch is about 500, and it
 
 ## Does it work?
 
-I tested it with 48 Claude Haiku agents. Scripts scored the answers, and the pass criteria were written down first.
+I tested it with 48 Claude Haiku agents. Scripts scored the answers, and the pass criteria were written down first. The tree met all but one: the 300-rule file followed one rule more (88 against 87 of 88).
 
 | What the agent read | Rules followed | Words of rules |
 |---|---|---|
