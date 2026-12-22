@@ -59,4 +59,12 @@ In the background it goes like this:
 
 This also saves tokens. My linear algebra branch is about 500 words, while the whole repo is about 2,600.
 
+## Why not just use the AI's own memory?
+
+An app's memory is handy, but it mostly writes itself and stays in that app. Here:
+
+- **I decide what is saved.** Nothing becomes a rule without my approval.
+- **I can see why.** Git shows what changed and when.
+- **It isn't tied to one tool.** They are plain files, so any agent or person can read them.
+
 Built with Claude Code. I designed the structure and approve every rule.
