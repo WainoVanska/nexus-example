@@ -16,31 +16,32 @@ This is a public example of my private version. The structure is the same, but t
 
 ## How I use the real one
 
-It's how I keep my own work with AI under control. I revised for a data structures exam with Claude, and rules started to form along the way: draw a picture when it helps, give hints instead of answers. I saved them under `school`. When I started revising for linear algebra, they were already there.
+I revised for a data structures exam with Claude, and rules started to form along the way: draw a picture when it helps, give hints instead of answers. I saved them under `school`. When I started revising for linear algebra, they were already there.
 
 All my rules are about 950 words. The linear algebra branch is about 500, and it stays that size when I add rules for other projects.
 
 ## Does it work?
 
-I tested it with 48 Claude Haiku agents. Scripts scored the answers, and the pass criteria were written down first. The tree met all but one: the 300-rule file followed one rule more (88 against 87 of 88).
+Claude Haiku agents wrote the same eight short texts with four different setups. Each text had 11 rules to follow, such as a word limit or a date format, and a script checked them.
 
-| What the agent read | Rules followed | Words of rules |
+| Setup | Rules followed | Rule text the agent had to read |
 |---|---|---|
-| No rules | 31% | 0 |
-| **One branch** | **99%** | **99** |
-| One file, 100 rules | 98% | 716 |
-| One file, 300 rules | 100% | 2,101 |
+| No rules | 27 of 88 (31%) | 0 words |
+| **Nexus (one branch)** | **87 of 88 (99%)** | **99 words** |
+| One file, 100 rules | 86 of 88 (98%) | 716 words |
+| One file, 300 rules | 88 of 88 (100%) | 2,101 words |
 
-Agents also picked the right branch from 50 topics in 39 of 40 tries, using only the topic names.
+**With Nexus the agent followed the rules about as well as with the 300-rule file, but read 95% less.**
+
+In a second test, agents picked the right branch from 50 topics in 39 of 40 tries.
 
 **Trade-offs**
 
-- **Good:** about the same result with 95% less rule text, and a branch stays the same size when other branches grow.
-- **No difference:** the texts didn't get better. Even 300 rules in one file worked fine.
-- **Bad:** someone has to keep the tree tidy, and a rule in the wrong branch is never read.
-- **Not worth it** for a few dozen rules. One file is simpler.
+- The texts didn't get better, only the reading got shorter.
+- A rule in the wrong branch is never read, so someone has to keep the tree tidy.
+- For a few dozen rules, one file is simpler.
 
-[Full results and limits](benchmark/README.md)
+It's a small test with one model. [Full results and limits](benchmark/README.md)
 
 ## Why not the AI's own memory?
 
@@ -51,7 +52,7 @@ An app's memory mostly writes itself and stays in that app. Here I decide what i
 ```
 nexus-example/
 ├── INDEX.md                  every topic and its other names
-├── global/                   rules for everything
+├── global/                   rules for everything, in CONVENTIONS.md like in every folder
 ├── kitchen/                  food safety
 │   ├── baking/               bread and pastries
 │   └── coffee/               coffee and other drinks
@@ -59,13 +60,11 @@ nexus-example/
 ├── website/                  texts and updates
 │   └── online-orders/        orders made online
 ├── inbox/                    ideas that are not rules yet
-├── benchmark/                test: one branch or one long file?
+├── benchmark/                the test and all its answers
 └── scripts/
-    ├── resolve.py            prints the rules for one topic
+    ├── resolve.py            prints the rules for a topic
     └── check.py              finds broken links and missing topics
 ```
-
-Every rule folder has one `CONVENTIONS.md`.
 
 ## Try it
 
