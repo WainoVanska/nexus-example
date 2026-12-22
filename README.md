@@ -22,7 +22,25 @@ All my rules are about 950 words. The linear algebra branch is about 500, and it
 
 ## Does it work?
 
-I tested it with 32 short writing tasks. An agent that read one branch followed 99% of the rules, about the same as one that read all 300 rules (100%), with 95% fewer words of rules to read. Without rules it was 31%. The tree doesn't make the answers better, it makes the same result cheaper. [Test and limits](benchmark/README.md)
+I tested it with 48 Claude Haiku agents. Scripts scored the answers, and the pass criteria were written down first.
+
+| What the agent read | Rules followed | Words of rules |
+|---|---|---|
+| No rules | 31% | 0 |
+| **One branch** | **99%** | **99** |
+| One file, 100 rules | 98% | 716 |
+| One file, 300 rules | 100% | 2,101 |
+
+Agents also picked the right branch from 50 topics in 39 of 40 tries, using only the topic names.
+
+**Trade-offs**
+
+- **Good:** about the same result with 95% less rule text, and a branch stays the same size when other branches grow.
+- **No difference:** the texts didn't get better. Even 300 rules in one file worked fine.
+- **Bad:** someone has to keep the tree tidy, and a rule in the wrong branch is never read.
+- **Not worth it** for a few dozen rules. One file is simpler.
+
+[Full results and limits](benchmark/README.md)
 
 ## Why not the AI's own memory?
 
@@ -54,8 +72,9 @@ Every rule folder has one `CONVENTIONS.md`.
 Python 3, nothing to install.
 
 ```
-python scripts/resolve.py bread    # prints the global, kitchen and baking rules
-python scripts/check.py            # checks the links and the index
+python scripts/resolve.py bread            # global, kitchen and baking rules
+python scripts/resolve.py bread, orders    # two branches at once
+python scripts/check.py                    # checks the links and the index
 ```
 
 To use it with an agent, add one line to a project's `CLAUDE.md` or `AGENTS.md`:

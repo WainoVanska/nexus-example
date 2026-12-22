@@ -1,6 +1,6 @@
 # Does the tree help?
 
-Same eight writing tasks, four setups:
+Two rounds, scored by scripts. In round 1 the same eight writing tasks were done with four setups:
 
 - **none:** no rules
 - **branch:** only the rules on the topic's path, like Nexus does it
@@ -9,13 +9,15 @@ Same eight writing tasks, four setups:
 
 Every task has 11 rules a script can check, such as the date format, a required sentence or the last line. Topics have different values for the same rule, so using the wrong branch shows.
 
-## Decided before running
+## Round 1: one branch or one long file?
+
+### Decided before running
 
 The tree works if **branch** follows at least as many rules as both long files and reads fewer words. If it doesn't, that is what this page will say.
 
-## Results
+### Results
 
-22 December 2026, Claude Haiku. 32 separate agents wrote one text each without knowing the setup, and [score.py](score.py) checked them. There was one round.
+22 December 2026, Claude Haiku. 32 separate agents wrote one text each without knowing the setup, and [score.py](score.py) checked them.
 
 | Setup | Rules followed | Perfect texts | Words of rules read | Extra tokens per task* |
 |---|---|---|---|---|
@@ -26,18 +28,18 @@ The tree works if **branch** follows at least as many rules as both long files a
 
 *Average compared with no rules, rounded.
 
-## What it means
+### What it means
 
 - **Rules work.** Without them the texts followed 31% of the rules, with them 98–100%.
 - **The tree didn't make the texts better.** All three ways of giving rules did equally well. The one miss in *branch* was a text of 61 words when the limit was 60.
 - **The tree is cheaper.** It read 95% fewer words of rules than the 300-rule file for about the same result.
 - **By the criterion above, the tree beat long100 but not long300**, which followed one rule more. With eight texts per setup, that difference is too small to mean anything.
 
-## Limits
+### Limits
 
 - Eight short writing tasks, one model, made-up rules.
 - Each agent also loaded about 100,000 tokens of its own instructions and tools, so the total saving was only about 4%.
-- The right branch was given to the agent. This doesn't test finding it.
+- The right branch was given to the agent. Round 2 tests finding it.
 
 ## Round 2: where the tree could fail
 
@@ -48,7 +50,25 @@ Decided before running:
 
 `resolve.py` could only print one topic before this round. It now takes several: `resolve.py bread, orders`.
 
-Not run yet.
+**Finding the branch: passed.** Two agents answered all 20 requests with each index.
+
+| Index | Right topics | Words read |
+|---|---|---|
+| names only | 39/40 (98%) | 100 |
+| names and descriptions | 40/40 (100%) | 645 |
+
+The one miss: teaching the night shift to lock up went to `service/evenings` instead of `training/evenings`. The descriptions cost over six times more words for one more right answer, so clear topic names matter more.
+
+**Two branches at once: passed.** Both setups got everything right.
+
+| Setup | Rules followed | Perfect notices | Words of rules read |
+|---|---|---|---|
+| two branches | 132/132 (100%) | 12/12 | 162 |
+| long300 | 132/132 (100%) | 12/12 | 2,101 |
+
+**Index and branch together:** about 200 words with the names-only index and 750 with descriptions, compared with 2,101 in one file. That is 91% or 65% less.
+
+Not tested: finding the branch and writing the text in the same task, other models, and rules that are hard to check with a script. The requests and the index were written by the same author, which makes finding the branch easier than in real life.
 
 ## Run it again
 
@@ -57,4 +77,4 @@ python benchmark/make_prompts.py my-run
 python benchmark/score.py my-run
 ```
 
-Between the two commands, give each file in `my-run/prompts` to a new agent and save its answer with the same name in `my-run/answers`. The texts from this round are in [run](run).
+Between the two commands, give each file in `my-run/prompts` to a new agent and save its answer with the same name in `my-run/answers`. Round 2 works the same way with `python benchmark/round2.py make my-run` and `python benchmark/round2.py score my-run`. All prompts and answers are in [run](run) and [run2](run2).

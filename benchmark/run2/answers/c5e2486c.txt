@@ -1,0 +1,22 @@
+Cleaning note CL-141
+Café Example is looking for volunteers for a cleaning day.
+Date: 05.03.2027
+Time: 2:30 pm
+Cost: 4,50 €
+You get:
+• One hot drink
+• Gloves and cleaning supplies
+• A certificate of volunteer hours
+The lift is on the left.
+Checked by CL-141
+=====
+Training note TR-82
+Café Example runs a barista course on Mar 5, 2027.
+Start: 2.30 p.m.
+Price: 4.50 euros
+Wifi is free.
+You get:
+* A barista apron
+* A printed guide to steaming milk
+* A certificate of completion
+Checked by TR-82

@@ -1,0 +1,19 @@
+Service note SE-44
+Café Example invites you to a brunch table on 5 March 2027 at 14.30.
+The brunch table costs €4.50 per guest.
+Your table includes:
++ One hour at a reserved table
++ Bread with butter and jam
++ A pot of tea or coffee
+Bring your own cup.
+Checked by SE-44
+=====
+Website note WE-57
+Our online brunch menu is ready to browse at Café Example.
+The brunch table is on Mar 5, 2027 at 2:30 pm and costs 4.50 euros per guest.
+The menu includes:
+- Eggs on toast
+- Fresh fruit
+- Coffee or tea
+Cards are welcome.
+Checked by WE-57
