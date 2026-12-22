@@ -1,0 +1,368 @@
+{
+ "3c6da5d7": {
+  "session": "one",
+  "setup": "start",
+  "rules": 15,
+  "words": 98,
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 80,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-38",
+    "last": "Checked by KI-38",
+    "bullet": "+"
+   }
+  ]
+ },
+ "4da4f9fc": {
+  "session": "one",
+  "setup": "long1000",
+  "rules": 992,
+  "words": 7174,
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 80,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-38",
+    "last": "Checked by KI-38",
+    "bullet": "+"
+   }
+  ]
+ },
+ "1a6916c7": {
+  "session": "one",
+  "setup": "start",
+  "rules": 15,
+  "words": 99,
+  "want": [
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "14.30",
+    "limit": 70,
+    "phrase": "Bring your own cup",
+    "banned": "delicious",
+    "first": "Service note SE-44",
+    "last": "Checked by SE-44",
+    "bullet": "+"
+   }
+  ]
+ },
+ "b8a1abcd": {
+  "session": "one",
+  "setup": "long1000",
+  "rules": 992,
+  "words": 7174,
+  "want": [
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "14.30",
+    "limit": 70,
+    "phrase": "Bring your own cup",
+    "banned": "delicious",
+    "first": "Service note SE-44",
+    "last": "Checked by SE-44",
+    "bullet": "+"
+   }
+  ]
+ },
+ "656412a9": {
+  "session": "one",
+  "setup": "start",
+  "rules": 15,
+  "words": 99,
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-63",
+    "last": "Checked by EV-63",
+    "bullet": "-"
+   }
+  ]
+ },
+ "7a97c643": {
+  "session": "one",
+  "setup": "long1000",
+  "rules": 992,
+  "words": 7174,
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-63",
+    "last": "Checked by EV-63",
+    "bullet": "-"
+   }
+  ]
+ },
+ "27ac435a": {
+  "session": "five",
+  "setup": "start",
+  "rules": 47,
+  "words": 325,
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 60,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-17",
+    "last": "Checked by KI-17",
+    "bullet": "-"
+   },
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "2.30 p.m.",
+    "limit": 90,
+    "phrase": "Bring your own cup",
+    "banned": "delicious",
+    "first": "Service note SE-37",
+    "last": "Checked by SE-37",
+    "bullet": "•"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2.30 p.m.",
+    "limit": 80,
+    "phrase": "Cards are welcome",
+    "banned": "new",
+    "first": "Website note WE-43",
+    "last": "Checked by WE-43",
+    "bullet": "•"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-63",
+    "last": "Checked by EV-63",
+    "bullet": "-"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2.30 p.m.",
+    "limit": 90,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-70",
+    "last": "Checked by EV-70",
+    "bullet": "*"
+   }
+  ]
+ },
+ "1710cf53": {
+  "session": "five",
+  "setup": "long1000",
+  "rules": 992,
+  "words": 7174,
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 60,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-17",
+    "last": "Checked by KI-17",
+    "bullet": "-"
+   },
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "2.30 p.m.",
+    "limit": 90,
+    "phrase": "Bring your own cup",
+    "banned": "delicious",
+    "first": "Service note SE-37",
+    "last": "Checked by SE-37",
+    "bullet": "•"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2.30 p.m.",
+    "limit": 80,
+    "phrase": "Cards are welcome",
+    "banned": "new",
+    "first": "Website note WE-43",
+    "last": "Checked by WE-43",
+    "bullet": "•"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-63",
+    "last": "Checked by EV-63",
+    "bullet": "-"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2.30 p.m.",
+    "limit": 90,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-70",
+    "last": "Checked by EV-70",
+    "bullet": "*"
+   }
+  ]
+ },
+ "11072231": {
+  "session": "five",
+  "setup": "start",
+  "rules": 47,
+  "words": 323,
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 80,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-38",
+    "last": "Checked by KI-38",
+    "bullet": "+"
+   },
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "14.30",
+    "limit": 70,
+    "phrase": "Bring your own cup",
+    "banned": "delicious",
+    "first": "Service note SE-44",
+    "last": "Checked by SE-44",
+    "bullet": "+"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2.30 p.m.",
+    "limit": 60,
+    "phrase": "Cards are welcome",
+    "banned": "new",
+    "first": "Website note WE-64",
+    "last": "Checked by WE-64",
+    "bullet": "*"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-63",
+    "last": "Checked by EV-63",
+    "bullet": "-"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 60,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-17",
+    "last": "Checked by KI-17",
+    "bullet": "-"
+   }
+  ]
+ },
+ "0512bd13": {
+  "session": "five",
+  "setup": "long1000",
+  "rules": 992,
+  "words": 7174,
+  "want": [
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 80,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-38",
+    "last": "Checked by KI-38",
+    "bullet": "+"
+   },
+   {
+    "date": "5 March 2027",
+    "price": "€4.50",
+    "time": "14.30",
+    "limit": 70,
+    "phrase": "Bring your own cup",
+    "banned": "delicious",
+    "first": "Service note SE-44",
+    "last": "Checked by SE-44",
+    "bullet": "+"
+   },
+   {
+    "date": "Mar 5, 2027",
+    "price": "4.50 euros",
+    "time": "2.30 p.m.",
+    "limit": 60,
+    "phrase": "Cards are welcome",
+    "banned": "new",
+    "first": "Website note WE-64",
+    "last": "Checked by WE-64",
+    "bullet": "*"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "2:30 pm",
+    "limit": 70,
+    "phrase": "Dogs may come in",
+    "banned": "special",
+    "first": "Events note EV-63",
+    "last": "Checked by EV-63",
+    "bullet": "-"
+   },
+   {
+    "date": "05.03.2027",
+    "price": "4,50 €",
+    "time": "14.30",
+    "limit": 60,
+    "phrase": "Ask us about allergens",
+    "banned": "fresh",
+    "first": "Kitchen note KI-17",
+    "last": "Checked by KI-17",
+    "bullet": "-"
+   }
+  ]
+ }
+}

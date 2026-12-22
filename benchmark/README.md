@@ -111,6 +111,18 @@ The last row uses the 1,100 extra tokens from round 1, where the agent got the b
 
 How the estimate works: extra tokens × 1.25 when they are first saved to the cache, × 0.1 each time they are read again, plus 100,000 × 0.1 for every extra step. In a shorter session the extra step is cheaper: at 20,000 tokens, one notice costs about 3,500 with the command and 8,000 with 300 rules.
 
+## Round 4: does it keep saving when the rules grow?
+
+Round 3 showed that running a command costs too much, so now the branches are in the context from the start. Same tasks as in round 3, plus one long file of about 1,000 rules.
+
+Decided before running:
+
+- **Quality:** Nexus must follow at least as many rules as each long file, give or take 2 percentage points.
+- **Savings:** it must add at least 50% fewer extra tokens than the 300-rule file, both for one notice and for five topics.
+- **Growth:** the savings must be bigger with 1,000 rules than with 300.
+
+Not run yet.
+
 ## Run it again
 
 ```
